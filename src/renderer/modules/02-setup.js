@@ -44,7 +44,9 @@ function populateDatalist(elementId, items) {
   if (!datalist) return;
   datalist.innerHTML = items.map(item => {
     const val = typeof item === 'string' ? item : item.name;
-    return `<option value="${escapeHtml(val)}"></option>`;
+    // HookahTools aliases carry the real name as hint, so a search for either name finds both.
+    const label = typeof item === 'object' && item.aliasOf ? ` label="${escapeHtml(`Alias von ${item.aliasOf}`)}"` : '';
+    return `<option value="${escapeHtml(val)}"${label}></option>`;
   }).join('');
 }
 
@@ -2893,7 +2895,8 @@ function renderCatalogList() {
       if (isCustomTobacco) {
         displayHtml = `<span>${escapeHtml(itemName)} <span class="badge-source-custom" title="Eigene Custom-Sorte (bearbeitbar & löschbar)">🟢 Custom</span></span>`;
       } else if (isHookahToolsTobacco) {
-        displayHtml = `<span>${escapeHtml(itemName)} <span class="badge-source-ht" title="Automatisch von HookahTools.de synchronisiert">🌐 HookahTools</span></span>`;
+        const aliasHint = item.aliasOf ? ` <span class="badge-source-ht" title="Anderer Name derselben Sorte bei HookahTools">Alias von ${escapeHtml(item.aliasOf)}</span>` : '';
+        displayHtml = `<span>${escapeHtml(itemName)} <span class="badge-source-ht" title="Automatisch von HookahTools.de synchronisiert">🌐 HookahTools</span>${aliasHint}</span>`;
       }
     } else if (catKey === 'promos') {
       const match = itemName.match(/^([^\(]+?)(?:\s*\((.+)\))?$/);

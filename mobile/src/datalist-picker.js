@@ -30,19 +30,24 @@ function ensurePopup() {
 function optionValues(input) {
   const datalist = document.getElementById(listId(input));
   if (!datalist) return [];
-  return [...datalist.options].map((option) => option.value).filter(Boolean);
+  return [...datalist.options]
+    .filter((option) => option.value)
+    .map((option) => ({ value: option.value, hint: option.label !== option.value ? option.label : '' }));
 }
 
+// Entries are strings or { value, hint }; the hint (e.g. "Alias von ...") is searched too.
 function filterValues(values, query) {
+  const entries = values.map((entry) => (typeof entry === 'string' ? { value: entry, hint: '' } : entry));
   const tokens = query.toLowerCase().split(/\s+/).filter(Boolean);
-  if (!tokens.length) return values.slice(0, MAX_ITEMS);
+  if (!tokens.length) return entries.slice(0, MAX_ITEMS);
   const starts = [];
   const contains = [];
-  for (const value of values) {
-    const lower = value.toLowerCase();
-    if (!tokens.every((token) => lower.includes(token))) continue;
+  for (const entry of entries) {
+    const lower = entry.value.toLowerCase();
+    const searchable = entry.hint ? `${lower} ${entry.hint.toLowerCase()}` : lower;
+    if (!tokens.every((token) => searchable.includes(token))) continue;
     if (lower === query.trim().toLowerCase()) continue;
-    (lower.startsWith(tokens[0]) ? starts : contains).push(value);
+    (lower.startsWith(tokens[0]) ? starts : contains).push(entry);
     if (starts.length >= MAX_ITEMS) break;
   }
   return starts.concat(contains).slice(0, MAX_ITEMS);
@@ -79,12 +84,18 @@ function render() {
   items = filterValues(optionValues(activeInput), activeInput.value || '');
   const box = ensurePopup();
   if (!items.length) { hide(); return; }
-  box.replaceChildren(...items.map((value) => {
+  box.replaceChildren(...items.map(({ value, hint }) => {
     const option = document.createElement('div');
     option.className = 'swg-dl-option';
     option.setAttribute('role', 'option');
     option.dataset.value = value;
     option.textContent = value;
+    if (hint) {
+      const hintEl = document.createElement('span');
+      hintEl.className = 'swg-dl-hint';
+      hintEl.textContent = hint;
+      option.appendChild(hintEl);
+    }
     return option;
   }));
   box.scrollTop = 0;

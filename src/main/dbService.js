@@ -33,6 +33,59 @@ function formatHookahToolsTobacco(brandName, line, flavorName) {
   return `${prefix} - ${n}`;
 }
 
+// Cache schema 2: every flavor keeps its HookahTools aliases (other names of the
+// same tobacco, e.g. "Sebero Black - Wonder" for "Sebero Black - Vanilla").
+const HOOKAHTOOLS_CACHE_SCHEMA = 2;
+
+function capitalizeAlias(name) {
+  if (name !== name.toLowerCase()) return name;
+  return name.replace(/(^|[\s\-(])(\p{L})/gu, (match, sep, ch) => sep + ch.toUpperCase());
+}
+
+function formatHookahToolsAliases(brandName, line, aliases, mainName) {
+  if (!Array.isArray(aliases)) return [];
+  const seen = new Set([String(mainName || '').toLowerCase()]);
+  const result = [];
+  for (const alias of aliases) {
+    const raw = typeof alias === 'string' ? alias : alias?.name;
+    if (typeof raw !== 'string' || !raw.trim()) continue;
+    const formatted = formatHookahToolsTobacco(brandName, line, capitalizeAlias(raw.replace(/\s+/g, ' ').trim()));
+    const key = formatted.toLowerCase();
+    if (!formatted || seen.has(key)) continue;
+    seen.add(key);
+    result.push(formatted);
+  }
+  return result;
+}
+
+function toHookahToolsCacheEntry(brandName, flavor) {
+  const name = formatHookahToolsTobacco(brandName, flavor.line, flavor.name);
+  if (!name) return null;
+  const entry = { name, flavor: formatFlavorNotes(flavor.base_notes, flavor.description) || null };
+  const aliases = formatHookahToolsAliases(brandName, flavor.line, flavor.aliases, name);
+  if (aliases.length) entry.aliases = aliases;
+  return entry;
+}
+
+// Merges cache entries by display name; later entries win, aliases are kept.
+function mergeHookahToolsEntries(...lists) {
+  const byName = new Map();
+  for (const list of lists) {
+    for (const item of (list || [])) {
+      const name = (typeof item === 'string' ? item : item?.name || '').trim();
+      if (!name) continue;
+      const flavor = typeof item === 'object' ? (item.flavor || null) : null;
+      const aliases = typeof item === 'object' && Array.isArray(item.aliases) ? item.aliases : [];
+      const previous = byName.get(name);
+      const merged = [...new Set([...(previous?.aliases || []), ...aliases])];
+      const entry = { name, flavor: flavor || previous?.flavor || null };
+      if (merged.length) entry.aliases = merged;
+      byName.set(name, entry);
+    }
+  }
+  return [...byName.values()].sort((a, b) => a.name.localeCompare(b.name, 'de'));
+}
+
 const NOTE_TRANSLATIONS = {
   strawberry: 'Erdbeere',
   raspberry: 'Himbeere',
@@ -417,6 +470,25 @@ class DatabaseService {
       }
     }
 
+    // 1b. A cache from before 8.0.13 has no aliases: borrow them from the bundled snapshot
+    // until the next online sync replaces the cache.
+    if (result.flavors.length > 0 && !(Number(result.meta?.schema) >= HOOKAHTOOLS_CACHE_SCHEMA)) {
+      try {
+        const snapshot = JSON.parse(fs.readFileSync(this.hookahToolsSnapshotPath, 'utf-8'));
+        const aliasesByName = new Map((snapshot?.flavors || [])
+          .filter(entry => entry && Array.isArray(entry.aliases) && entry.aliases.length)
+          .map(entry => [entry.name, entry.aliases]));
+        if (aliasesByName.size) {
+          result.flavors = result.flavors.map(entry => {
+            const name = typeof entry === 'string' ? entry : entry?.name;
+            const aliases = aliasesByName.get(name);
+            if (!aliases || typeof entry !== 'object' || entry.aliases) return entry;
+            return { ...entry, aliases };
+          });
+        }
+      } catch (e) {}
+    }
+
     // 2. If userData cache is empty, fall back to bundled snapshot
     if (result.flavors.length === 0) {
       try {
@@ -511,6 +583,26 @@ class DatabaseService {
         isCustom: false
       });
       seenNames.add(name.toLowerCase());
+    }
+
+    // 3. HookahTools aliases as own selectable entries ("Sebero Black - Wonder" → Vanilla).
+    //    Real names win when an alias collides with an existing entry.
+    for (const item of hookahTobacco) {
+      if (!item || typeof item !== 'object' || !Array.isArray(item.aliases)) continue;
+      const mainName = String(item.name || '').trim();
+      if (!mainName) continue;
+      for (const alias of item.aliases) {
+        const name = typeof alias === 'string' ? alias.trim() : '';
+        if (!name || seenNames.has(name.toLowerCase())) continue;
+        combinedTobacco.push({
+          name,
+          flavor: item.flavor ? String(item.flavor).trim() : null,
+          source: 'hookahtools',
+          isCustom: false,
+          aliasOf: mainName
+        });
+        seenNames.add(name.toLowerCase());
+      }
     }
 
     return {
@@ -610,7 +702,9 @@ class DatabaseService {
       const hookahTobacco = Array.isArray(catalog.hookahTobacco) ? catalog.hookahTobacco : [];
 
       // If already in HookahTools, no need to duplicate into Custom
-      const existsInHT = hookahTobacco.some(i => (typeof i === 'string' ? i : i.name).toLowerCase() === itemName.toLowerCase());
+      const lowerName = itemName.toLowerCase();
+      const existsInHT = hookahTobacco.some(i => (typeof i === 'string' ? i : i.name).toLowerCase() === lowerName
+        || (Array.isArray(i?.aliases) && i.aliases.some(alias => String(alias).toLowerCase() === lowerName)));
       if (existsInHT) {
         return false;
       }
@@ -853,8 +947,9 @@ class DatabaseService {
   async fetchHookahToolsTobacco(force = false) {
     const localCache = this.getHookahToolsCacheData();
 
-    // 1. Smart Check & Delta-Sync
-    if (!force && localCache.flavors && localCache.flavors.length > 0) {
+    // 1. Smart Check & Delta-Sync (an older cache without aliases gets one full download)
+    const hasCurrentSchema = Number(localCache.meta?.schema) >= HOOKAHTOOLS_CACHE_SCHEMA;
+    if (!force && hasCurrentSchema && localCache.flavors && localCache.flavors.length > 0) {
       try {
         const meta = await this.fetchHookahToolsMetadata();
         if (meta.success) {
@@ -880,7 +975,7 @@ class DatabaseService {
           const isAdditionsOnly = meta.totalCount >= localCache.meta.totalCount && localCache.meta.latestUpdatedAt;
           if (isAdditionsOnly) {
             console.log(`[HookahTools DeltaSync] Fetching only new flavors added since ${localCache.meta.latestUpdatedAt}...`);
-            const deltaFlavors = await fetchSupabaseEndpoint(`flavors?select=id,name,brand_id,line,description,base_notes,updated_at&updated_at=gt.${encodeURIComponent(localCache.meta.latestUpdatedAt)}&order=updated_at.asc`);
+            const deltaFlavors = await fetchSupabaseEndpoint(`flavors?select=id,name,brand_id,line,description,base_notes,aliases,updated_at&updated_at=gt.${encodeURIComponent(localCache.meta.latestUpdatedAt)}&order=updated_at.asc`);
 
             if (Array.isArray(deltaFlavors) && deltaFlavors.length > 0) {
               const brandMap = await this.getBrandMap();
@@ -892,29 +987,18 @@ class DatabaseService {
                   const refreshedBrands = await this.getBrandMap(true);
                   brand = (f.brand_id && refreshedBrands[f.brand_id]) ? refreshedBrands[f.brand_id] : f.brand_id;
                 }
-                const formatted = formatHookahToolsTobacco(brand, f.line, f.name);
-                if (formatted) {
-                  const flavor = formatFlavorNotes(f.base_notes, f.description);
-                  newFormatted.push({ name: formatted, flavor });
-                }
+                const entry = toHookahToolsCacheEntry(brand, f);
+                if (entry) newFormatted.push(entry);
               }
 
-              const flavorMap = new Map();
-              for (const entry of (localCache.flavors || [])) {
-                const n = (typeof entry === 'string' ? entry : entry.name || '').trim();
-                const fl = typeof entry === 'object' ? (entry.flavor || null) : null;
-                if (n) flavorMap.set(n, fl);
-              }
-              for (const entry of newFormatted) {
-                flavorMap.set(entry.name, entry.flavor);
-              }
-
-              const mergedList = Array.from(flavorMap.entries())
-                .map(([name, flavor]) => flavor ? { name, flavor } : { name, flavor: null })
-                .sort((a, b) => a.name.localeCompare(b.name, 'de'));
+              // Updated flavors replace their old entry completely (aliases may have changed).
+              const updatedNames = new Set(newFormatted.map(entry => entry.name));
+              const kept = (localCache.flavors || []).filter(entry => !updatedNames.has((typeof entry === 'string' ? entry : entry?.name || '').trim()));
+              const mergedList = mergeHookahToolsEntries(kept, newFormatted);
 
               const updatedCache = {
                 meta: {
+                  schema: HOOKAHTOOLS_CACHE_SCHEMA,
                   totalCount: meta.totalCount || mergedList.length,
                   latestId: meta.latestId || localCache.meta.latestId,
                   latestUpdatedAt: meta.latestUpdatedAt || localCache.meta.latestUpdatedAt,
@@ -950,7 +1034,7 @@ class DatabaseService {
       let hasMore = true;
 
       while (hasMore) {
-        const page = await fetchSupabaseEndpoint(`flavors?select=id,name,brand_id,line,description,base_notes&order=name.asc&limit=${limit}&offset=${offset}`);
+        const page = await fetchSupabaseEndpoint(`flavors?select=id,name,brand_id,line,description,base_notes,aliases&order=name.asc&limit=${limit}&offset=${offset}`);
         if (!Array.isArray(page) || page.length === 0) {
           hasMore = false;
         } else {
@@ -966,24 +1050,16 @@ class DatabaseService {
       for (const f of allFlavors) {
         if (!f || !f.name) continue;
         const brand = (f.brand_id && brandMap[f.brand_id]) ? brandMap[f.brand_id] : (f.brand_id || '');
-        const formatted = formatHookahToolsTobacco(brand, f.line, f.name);
-        if (formatted) {
-          const flavor = formatFlavorNotes(f.base_notes, f.description);
-          formattedList.push({ name: formatted, flavor });
-        }
+        const entry = toHookahToolsCacheEntry(brand, f);
+        if (entry) formattedList.push(entry);
       }
 
-      const flavorMap = new Map();
-      for (const entry of formattedList) {
-        flavorMap.set(entry.name, entry.flavor);
-      }
-      const uniqueTobacco = Array.from(flavorMap.entries())
-        .map(([name, flavor]) => flavor ? { name, flavor } : { name, flavor: null })
-        .sort((a, b) => a.name.localeCompare(b.name, 'de'));
+      const uniqueTobacco = mergeHookahToolsEntries(formattedList);
       if (uniqueTobacco.length > 0) {
         const meta = await this.fetchHookahToolsMetadata();
         const cachePayload = {
           meta: {
+            schema: HOOKAHTOOLS_CACHE_SCHEMA,
             totalCount: meta.totalCount || allFlavors.length,
             latestId: meta.latestId || '',
             latestUpdatedAt: meta.latestUpdatedAt || '',

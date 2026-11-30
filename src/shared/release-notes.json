@@ -1,8 +1,13 @@
 {
-  "version": "8.0.12",
-  "title": "Neu in Version 8.0.12",
+  "version": "8.0.13",
+  "title": "Neu in Version 8.0.13",
   "intro": "Seit 8.0.1: Push-Benachrichtigungen in der Android-App, Lesebestätigungen im Mod-Chat, mehr Kontrolle im Dashboard, verbesserter Setup-Import, private Mod-Nachrichten und ChatGames-Steuerung.",
   "items": [
+    {
+      "icon": "🏷️",
+      "title": "Tabak-Aliase von HookahTools",
+      "description": "Tabake mit anderem Namen werden jetzt gefunden, z. B. „Sebero Black - Wonder“ für „Sebero Black - Vanilla“. In der Vorschlagsliste steht der Alias mit Hinweis auf den Originalnamen; eingetragen wird genau der Name, den du auswählst."
+    },
     {
       "icon": "🔎",
       "title": "Saubere Vorschlagsliste in der Android-App",

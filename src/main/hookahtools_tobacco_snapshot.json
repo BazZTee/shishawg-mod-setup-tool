@@ -1,9 +1,11 @@
 {
   "meta": {
-    "totalCount": 5926,
-    "latestId": "sebero-iscer",
-    "latestUpdatedAt": "2026-09-03T21:15:19.254786+00:00",
-    "bundledAt": "2026-09-03T21:16:16.017Z",
+    "schema": 2,
+    "totalCount": 6085,
+    "latestId": "trofimoffs-hurtleberry",
+    "latestUpdatedAt": "2026-11-28T14:47:03.953176+00:00",
+    "lastChecked": "2026-11-30T18:55:53.652Z",
+    "bundledAt": "2026-11-30T18:55:53.663Z",
     "hasFlavors": true
   },
   "flavors": [
@@ -13,7 +15,7 @@
     },
     {
       "name": "030 - Bärenstark 42",
-      "flavor": "Ice, Red_berries"
+      "flavor": "Ice, Red_berry"
     },
     {
       "name": "030 - Black Annab",
@@ -56,128 +58,140 @@
       "flavor": "Pfirsich, Ice"
     },
     {
+      "name": "187 - #31 solo Exotica",
+      "flavor": "Ice_cream, Maracuja"
+    },
+    {
+      "name": "187 - 040 Hamburg",
+      "flavor": "Black_currant, Erdbeere, Blaubeere, Brombeere, Himbeere"
+    },
+    {
+      "name": "187 - AMG",
+      "flavor": "Minze, Traube"
+    },
+    {
+      "name": "187 - Beach Vibez",
+      "flavor": "Limette, Himbeere"
+    },
+    {
+      "name": "187 - Blue Devil",
+      "flavor": "Blaubeere, Cranberry, Cactus"
+    },
+    {
+      "name": "187 - Favela",
+      "flavor": "Banane, Ananas, Kokosnuss"
+    },
+    {
+      "name": "187 - FCK TUZ",
+      "flavor": "Zitrone, Erdbeere, Orange, Cactus, Ice"
+    },
+    {
+      "name": "187 - Glacier",
+      "flavor": "Ice_bonbon"
+    },
+    {
       "name": "187 - Green Lights",
       "flavor": "Kiwi"
+    },
+    {
+      "name": "187 - Happy Cactuz",
+      "flavor": "Limette, Cactus, Maracuja"
     },
     {
       "name": "187 - Hello Raffa",
       "flavor": "Kokosnuss, Mandel, Zitrone"
     },
     {
+      "name": "187 - I Love Hamburg",
+      "flavor": "Melone, Wassermelone, Honeydew"
+    },
+    {
+      "name": "187 - iScream Pistacio",
+      "flavor": "Pistazie, Vanille"
+    },
+    {
       "name": "187 - Juicy Puzzy",
-      "flavor": "Blaubeere, Honig, Zitrone, Minze"
+      "flavor": "Minze, Zitrone, Blaubeere"
+    },
+    {
+      "name": "187 - Ma Panty",
+      "flavor": "Mango, Pfirsich, Sternfrucht, Guave"
     },
     {
       "name": "187 - Mama Candy",
       "flavor": "Guave, Mango, Pfirsich, Sternfrucht"
     },
     {
+      "name": "187 - Mrs Green",
+      "flavor": "Limette"
+    },
+    {
+      "name": "187 - New Flash",
+      "flavor": "Limette, Dragon_fruit, Cola"
+    },
+    {
+      "name": "187 - Oldschool Bang",
+      "flavor": "Doppelapfel, Apfel, Anise"
+    },
+    {
+      "name": "187 - Pille",
+      "flavor": "Ice, Honeydew, Fruit_mix"
+    },
+    {
+      "name": "187 - Pink Mellow",
+      "flavor": "Grapefruit, Limette, Wassermelone"
+    },
+    {
       "name": "187 - Purple Drank",
       "flavor": "Zitrone, Blaubeere"
+    },
+    {
+      "name": "187 - Quelle",
+      "flavor": "Minze, Traube"
     },
     {
       "name": "187 - Red Light District",
       "flavor": "Banane, Kirsche"
     },
     {
+      "name": "187 - Siwlez",
+      "flavor": "Limette, Zitrone, Erdbeere, Orange"
+    },
+    {
+      "name": "187 - SKITTLEZ",
+      "flavor": "Skittles"
+    },
+    {
+      "name": "187 - Sparkling IzeT",
+      "flavor": "Zitrone, Ice"
+    },
+    {
+      "name": "187 - Sparkling Peaz",
+      "flavor": "Pfirsich, Ice"
+    },
+    {
+      "name": "187 - The Palm",
+      "flavor": "Kokosnuss, Limette"
+    },
+    {
+      "name": "187 - Voodoo King",
+      "flavor": "Mango, Dragon_fruit, Traube, Kiwi, Ananas"
+    },
+    {
+      "name": "187 - Wild Beast",
+      "flavor": "Beerenmix, Tee"
+    },
+    {
       "name": "187 - Women To Go",
       "flavor": "Limette, Mango, Physalis"
     },
     {
+      "name": "187 Dark - 040 Hamburg",
+      "flavor": "Erdbeere, Blaubeere, Brombeere, Himbeere, Currant"
+    },
+    {
       "name": "187 Dark - Dark G",
       "flavor": "Black_grape, Ice"
-    },
-    {
-      "name": "187 Strassenbande - 040 Hamburg",
-      "flavor": "Black_currant, Erdbeere, Blaubeere, Brombeere, Himbeere"
-    },
-    {
-      "name": "187 Strassenbande - AMG",
-      "flavor": "Minze, Traube"
-    },
-    {
-      "name": "187 Strassenbande - Beach Vibez",
-      "flavor": "Limette, Himbeere"
-    },
-    {
-      "name": "187 Strassenbande - Blue Devil",
-      "flavor": "Blaubeere, Cranberry, Cactus"
-    },
-    {
-      "name": "187 Strassenbande - FCK TUZ",
-      "flavor": "Zitrone, Erdbeere, Orange, Cactus, Ice"
-    },
-    {
-      "name": "187 Strassenbande - Glacier",
-      "flavor": "Ice_bonbon"
-    },
-    {
-      "name": "187 Strassenbande - Happy Cactuz",
-      "flavor": "Limette, Cactus, Maracuja"
-    },
-    {
-      "name": "187 Strassenbande - I Love Hamburg",
-      "flavor": "Melone, Wassermelone, Honeydew"
-    },
-    {
-      "name": "187 Strassenbande - iScream Pistacio",
-      "flavor": "Pistazie, Vanille"
-    },
-    {
-      "name": "187 Strassenbande - Juicy Puzzy",
-      "flavor": "Minze, Zitrone, Blaubeere"
-    },
-    {
-      "name": "187 Strassenbande - Ma Panty",
-      "flavor": "Mango, Pfirsich, Sternfrucht, Guave"
-    },
-    {
-      "name": "187 Strassenbande - Mrs Green",
-      "flavor": "Limette"
-    },
-    {
-      "name": "187 Strassenbande - New Flash",
-      "flavor": "Limette, Dragonfruit, Cola"
-    },
-    {
-      "name": "187 Strassenbande - Oldschool Bang",
-      "flavor": "Doppelapfel, Apfel, Anise"
-    },
-    {
-      "name": "187 Strassenbande - Pille",
-      "flavor": "Ice, Honeydew_melon, Fruit_mix"
-    },
-    {
-      "name": "187 Strassenbande - Pink Mellow",
-      "flavor": "Grapefruit, Limette, Wassermelone"
-    },
-    {
-      "name": "187 Strassenbande - Quelle",
-      "flavor": "Minze, Traube"
-    },
-    {
-      "name": "187 Strassenbande - Siwlez",
-      "flavor": "Limette, Zitrone, Erdbeere, Orange"
-    },
-    {
-      "name": "187 Strassenbande - SKITTLEZ",
-      "flavor": "Skittles"
-    },
-    {
-      "name": "187 Strassenbande - Sparkling IzeT",
-      "flavor": "Zitrone, Ice"
-    },
-    {
-      "name": "187 Strassenbande - Sparkling Peaz",
-      "flavor": "Pfirsich, Ice"
-    },
-    {
-      "name": "187 Strassenbande - Voodoo King",
-      "flavor": "Mango, Dragonfruit, Traube, Kiwi, Ananas"
-    },
-    {
-      "name": "187 Strassenbande - Wild Beast",
-      "flavor": "Beerenmix, Tee"
     },
     {
       "name": "27er Tobacco - Nefis",
@@ -189,7 +203,7 @@
     },
     {
       "name": "27er Tobacco Blonde - Blue Dragon",
-      "flavor": "Dragonfruit, Blaubeere"
+      "flavor": "Dragon_fruit, Blaubeere"
     },
     {
       "name": "27er Tobacco Blonde - Dark Ice",
@@ -208,16 +222,12 @@
       "flavor": "Wassermelone, Erdbeere, Kirsche, Ice, Apple_red"
     },
     {
-      "name": "7Days - C. Death",
-      "flavor": "Ice, Menthol, Cane_mint"
-    },
-    {
       "name": "7Days Classic - Anachee",
       "flavor": "Ananas, Litschi"
     },
     {
       "name": "7Days Classic - C. Death",
-      "flavor": "Cooling"
+      "flavor": "Ice, Menthol, Cane_mint"
     },
     {
       "name": "7Days Classic - CCLB",
@@ -417,7 +427,7 @@
     },
     {
       "name": "Aamoza - Dragon Lmn",
-      "flavor": "Minze, Dragonfruit, Exotic"
+      "flavor": "Minze, Dragon_fruit, Exotic"
     },
     {
       "name": "Aamoza - Exotica",
@@ -541,7 +551,7 @@
     },
     {
       "name": "Adalya - Blue Dragon",
-      "flavor": "Dragonfruit, Blaubeere"
+      "flavor": "Dragon_fruit, Blaubeere"
     },
     {
       "name": "Adalya - Blue Ice",
@@ -573,7 +583,7 @@
     },
     {
       "name": "Adalya - Code Dragon",
-      "flavor": "Dragonfruit, Zitrone, Cola"
+      "flavor": "Dragon_fruit, Zitrone, Cola"
     },
     {
       "name": "Adalya - Cola Dragon",
@@ -609,11 +619,14 @@
     },
     {
       "name": "Adalya - Esmeralda",
-      "flavor": "Dragonfruit, Kiwi, Blaubeere"
+      "flavor": "Dragon_fruit, Kiwi, Blaubeere"
     },
     {
       "name": "Adalya - Frosty App",
-      "flavor": "Ice, Apfel"
+      "flavor": "Ice, Apfel",
+      "aliases": [
+        "Adalya - Ice Apple"
+      ]
     },
     {
       "name": "Adalya - Grape Mint",
@@ -638,6 +651,10 @@
     {
       "name": "Adalya - Havana",
       "flavor": "Erdbeere, Orange, Ice"
+    },
+    {
+      "name": "Adalya - Hawai",
+      "flavor": "Mango, Ananas, Minze"
     },
     {
       "name": "Adalya - Hawaii",
@@ -694,6 +711,13 @@
     {
       "name": "Adalya - Lyc Blue",
       "flavor": "Litschi, Blaubeere"
+    },
+    {
+      "name": "Adalya - Madagascar Nights",
+      "flavor": "Litschi, Menthol, Blaubeere",
+      "aliases": [
+        "Adalya - Lychee Blue"
+      ]
     },
     {
       "name": "Adalya - Mango Tango",
@@ -852,11 +876,11 @@
       "flavor": "Maracuja"
     },
     {
-      "name": "Aeon Black Series  I - Graypz",
+      "name": "Aeon Black Series I - Graypz",
       "flavor": "Traube"
     },
     {
-      "name": "Aeon Black Series 1 - Rosea",
+      "name": "Aeon Black Series I - Rosea",
       "flavor": "Rose, Himbeere"
     },
     {
@@ -905,7 +929,7 @@
     },
     {
       "name": "Afzal - Bombay Pan Masala",
-      "flavor": "Spices, Nut"
+      "flavor": "Spice, Nut"
     },
     {
       "name": "Afzal - Candy Krush",
@@ -1012,10 +1036,6 @@
       "flavor": "Pan, Saffron"
     },
     {
-      "name": "Afzal - Kiwi",
-      "flavor": "Kiwi"
-    },
-    {
       "name": "Afzal - Kiwi Fusion",
       "flavor": "Beerenmix, Erdbeere, Kiwi, Blaubeere"
     },
@@ -1077,7 +1097,7 @@
     },
     {
       "name": "Afzal - Pan Fusion",
-      "flavor": "Pan, Spices"
+      "flavor": "Pan, Spice"
     },
     {
       "name": "Afzal - Pan Masala Supreme",
@@ -1089,7 +1109,7 @@
     },
     {
       "name": "Afzal - Pan Twist",
-      "flavor": "Spices"
+      "flavor": "Spice"
     },
     {
       "name": "Afzal - Peach",
@@ -1312,12 +1332,12 @@
       "flavor": "Kokosnuss"
     },
     {
-      "name": "Aino Dark - Dark Great Fruit",
-      "flavor": "Grapefruit"
-    },
-    {
       "name": "Aino Dark - Dark OHA",
       "flavor": "Guave"
+    },
+    {
+      "name": "Aino Dark - Great Frut",
+      "flavor": "Grapefruit"
     },
     {
       "name": "Aino Dark - Lapina",
@@ -1329,7 +1349,7 @@
     },
     {
       "name": "Aino Dark - Sakura",
-      "flavor": "Kirsche"
+      "flavor": "Cherry_blossom"
     },
     {
       "name": "Aino Dark - Tngrn Dream",
@@ -1356,7 +1376,7 @@
       "flavor": "Grüner Apfel"
     },
     {
-      "name": "Aino Strong - Greatfrut",
+      "name": "Aino Strong - Great Frut",
       "flavor": "Grapefruit"
     },
     {
@@ -1409,11 +1429,11 @@
     },
     {
       "name": "Aino Strong - Yoga Mang",
-      "flavor": "Yoghurt, Mango"
+      "flavor": "Yogurt, Mango"
     },
     {
       "name": "Aino Strong - Yoga Razz",
-      "flavor": "Yoghurt, Himbeere"
+      "flavor": "Yogurt, Himbeere"
     },
     {
       "name": "Aino Strong - Zonte",
@@ -1450,6 +1470,10 @@
     {
       "name": "Al Fakher - Blueberry",
       "flavor": "Blaubeere"
+    },
+    {
+      "name": "Al Fakher - Blueberry Vanilla Ice Cream",
+      "flavor": "Blaubeere, Ice_cream, Vanille"
     },
     {
       "name": "Al Fakher - Blueberry With Mint",
@@ -1561,11 +1585,14 @@
     },
     {
       "name": "Al Fakher - Hubbly",
-      "flavor": "Spices, Früchtemix"
+      "flavor": "Spice, Früchtemix"
     },
     {
       "name": "Al Fakher - Kiwi",
-      "flavor": "Kiwi"
+      "flavor": "Kiwi",
+      "aliases": [
+        "Al Fakher - Twiwi"
+      ]
     },
     {
       "name": "Al Fakher - Lemon",
@@ -1593,7 +1620,7 @@
     },
     {
       "name": "Al Fakher - Majestic Aurora",
-      "flavor": "Pine, Needles, Herbal"
+      "flavor": "Pine, Needle, Herbal"
     },
     {
       "name": "Al Fakher - Mango",
@@ -1733,11 +1760,11 @@
     },
     {
       "name": "Al Fakher Fusion - Georgia Peach Pie",
-      "flavor": "Pfirsich, Spices"
+      "flavor": "Pfirsich, Spice"
     },
     {
       "name": "Al Fakher Fusion - Harvest Moon",
-      "flavor": "Limette, Zitrone, Greentea"
+      "flavor": "Limette, Zitrone, Green_tea"
     },
     {
       "name": "Al Fakher Fusion - Lucid Dream",
@@ -1777,7 +1804,7 @@
     },
     {
       "name": "Al Mani - Berrinda",
-      "flavor": "Blaubeere, Red_berries"
+      "flavor": "Blaubeere, Red_berry"
     },
     {
       "name": "Al Mani - Caribia",
@@ -1805,7 +1832,7 @@
     },
     {
       "name": "Al Mani - Lovely",
-      "flavor": "Wassermelone, Honeydew_melon, Maracuja"
+      "flavor": "Wassermelone, Honeydew, Maracuja"
     },
     {
       "name": "Al Mani - Mohito",
@@ -1844,8 +1871,15 @@
       "flavor": "Mango, Erdbeere, Blaubeere, Maracuja"
     },
     {
+      "name": "Al Massiva - Ana Bahebak",
+      "flavor": "Grüner Apfel, Sugar"
+    },
+    {
       "name": "Al Massiva - Big M",
-      "flavor": "Minze, Pfirsich"
+      "flavor": "Minze, Pfirsich",
+      "aliases": [
+        "Al Massiva - Massiv"
+      ]
     },
     {
       "name": "Al Massiva - Black Lebanese",
@@ -1861,11 +1895,11 @@
     },
     {
       "name": "Al Massiva - Blut gegen Blut",
-      "flavor": "Dragonfruit, Zitrone"
+      "flavor": "Dragon_fruit, Zitrone"
     },
     {
       "name": "Al Massiva - Bruderherz",
-      "flavor": "Dragonfruit"
+      "flavor": "Dragon_fruit"
     },
     {
       "name": "Al Massiva - Cabrio in Marbella",
@@ -1885,7 +1919,15 @@
     },
     {
       "name": "Al Massiva - Löwenherz",
-      "flavor": "Dragonfruit, Pfirsich, Himbeere"
+      "flavor": "Dragon_fruit, Pfirsich, Himbeere"
+    },
+    {
+      "name": "Al Massiva - Miami White",
+      "flavor": "Pfirsich, Erdbeere"
+    },
+    {
+      "name": "Al Massiva - Nasib",
+      "flavor": "Lemon_cake"
     },
     {
       "name": "Al Massiva - Nightkiller",
@@ -1894,6 +1936,10 @@
     {
       "name": "Al Massiva - Pink King",
       "flavor": "Himbeere"
+    },
+    {
+      "name": "Al Massiva - Red Rider",
+      "flavor": "Pflaume, Kirsche"
     },
     {
       "name": "Al Massiva - Skylines",
@@ -1909,7 +1955,7 @@
     },
     {
       "name": "Al Waha - 66",
-      "flavor": "Wassermelone, Red_berries, Honeydew_melon"
+      "flavor": "Wassermelone, Red_berry, Honeydew"
     },
     {
       "name": "Al Waha - Africano Lemon",
@@ -1961,7 +2007,7 @@
     },
     {
       "name": "Al Waha - Arctic Melon",
-      "flavor": "Wassermelone, Ice, Honeydew_melon"
+      "flavor": "Wassermelone, Ice, Honeydew"
     },
     {
       "name": "Al Waha - Arctic Peach",
@@ -1993,7 +2039,7 @@
     },
     {
       "name": "Al Waha - Belgrade Nights",
-      "flavor": "Honeydew_melon, Berry_mix"
+      "flavor": "Honeydew, Berry_mix"
     },
     {
       "name": "Al Waha - Big Boy",
@@ -2081,7 +2127,7 @@
     },
     {
       "name": "Al Waha - Chai Latte",
-      "flavor": "Zimt, Tee, Milch, Spices"
+      "flavor": "Zimt, Tee, Milch, Spice"
     },
     {
       "name": "Al Waha - Cherry",
@@ -2225,7 +2271,7 @@
     },
     {
       "name": "Al Waha - Golden Grape",
-      "flavor": "Grape_white"
+      "flavor": "White_grape"
     },
     {
       "name": "Al Waha - Grape",
@@ -2297,7 +2343,7 @@
     },
     {
       "name": "Al Waha - I Love 66",
-      "flavor": "Wassermelone, Honeydew_melon, Maracuja"
+      "flavor": "Wassermelone, Honeydew, Maracuja"
     },
     {
       "name": "Al Waha - Ice Apple",
@@ -2449,7 +2495,7 @@
     },
     {
       "name": "Al Waha - Maramello",
-      "flavor": "Minze, Honeydew_melon, Exotic_fruits"
+      "flavor": "Minze, Honeydew, Exotic_fruits"
     },
     {
       "name": "Al Waha - Margarita",
@@ -2465,11 +2511,15 @@
     },
     {
       "name": "Al Waha - Melon",
-      "flavor": "Honeydew_melon"
+      "flavor": "Honeydew"
     },
     {
       "name": "Al Waha - Melon Berry",
-      "flavor": "Blaubeere, Honeydew_melon"
+      "flavor": "Blaubeere, Honeydew"
+    },
+    {
+      "name": "Al Waha - Memories",
+      "flavor": "Kaugummi, Pfirsich"
     },
     {
       "name": "Al Waha - Menthol Fusion",
@@ -2688,16 +2738,12 @@
       "flavor": "Peanut, Peanut_butter"
     },
     {
-      "name": "Anda - Sörensen",
-      "flavor": "Minze"
-    },
-    {
       "name": "Anda Blonde - Blue Toteta",
       "flavor": "Blaubeere, Pancake"
     },
     {
       "name": "Anda Blonde - Casinada",
-      "flavor": "Floral, Lemonade, Cassis, Currant"
+      "flavor": "Floral, Lemonade, Black_currant, Currant"
     },
     {
       "name": "Anda Blonde - Chupala",
@@ -2709,7 +2755,7 @@
     },
     {
       "name": "Anda Blonde - Mandingo",
-      "flavor": "Mango, Kokosnuss, Chocolate_white"
+      "flavor": "Mango, Kokosnuss, White_chocolate"
     },
     {
       "name": "Anda Blonde - Mentido",
@@ -2724,12 +2770,16 @@
       "flavor": "Erdbeere, Kiwi"
     },
     {
+      "name": "Anda Blonde - Sörensen",
+      "flavor": "Minze"
+    },
+    {
       "name": "Anda Blonde - Soul Dia",
       "flavor": "Limette, Wassermelone, Apfel, Candy"
     },
     {
       "name": "Anda Blonde - Temptation",
-      "flavor": "Ice, Chocolate_white, Fruit_mix"
+      "flavor": "Ice, White_chocolate, Fruit_mix"
     },
     {
       "name": "Anda Blonde - Tiki Taka",
@@ -2757,7 +2807,27 @@
     },
     {
       "name": "Anda Blyat - Temptation",
-      "flavor": "Himbeere, Chocolate_white"
+      "flavor": "Himbeere, White_chocolate"
+    },
+    {
+      "name": "Antagonist - Kaffir Lime",
+      "flavor": "Limette"
+    },
+    {
+      "name": "Antagonist - Mulled Wine",
+      "flavor": "Mulled_wine"
+    },
+    {
+      "name": "Antagonist - Perfume",
+      "flavor": "Perfume"
+    },
+    {
+      "name": "Antagonist Limited - XIX Cuba Hookah Cigar",
+      "flavor": "Tobacco"
+    },
+    {
+      "name": "Antagonist Limited - XIX Nicaragua Hookah Cigar",
+      "flavor": "Tobacco"
     },
     {
       "name": "Aqua Mentha - African Crush",
@@ -2821,7 +2891,10 @@
     },
     {
       "name": "Aqua Mentha - Green Snake",
-      "flavor": "Gurke, Menthol"
+      "flavor": "Gurke, Menthol",
+      "aliases": [
+        "Aqua Mentha - Aqua Cucumber"
+      ]
     },
     {
       "name": "Aqua Mentha - Kmsutra",
@@ -2829,7 +2902,7 @@
     },
     {
       "name": "Aqua Mentha - Mystery",
-      "flavor": "Dragonfruit, Traube, Cactus, Himbeere"
+      "flavor": "Dragon_fruit, Traube, Cactus, Himbeere"
     },
     {
       "name": "Aqua Mentha - Purple Teeny",
@@ -2842,6 +2915,10 @@
     {
       "name": "Aqua Mentha - Red & Blue",
       "flavor": "Beerenmix, Blaubeere, Himbeere"
+    },
+    {
+      "name": "Aqua Mentha - Red & Green",
+      "flavor": "Grüner Apfel, Apple_red"
     },
     {
       "name": "Aqua Mentha - Red Balls",
@@ -2862,14 +2939,6 @@
     {
       "name": "Aqua Mentha - Wild Mo",
       "flavor": "Mango, Menthol"
-    },
-    {
-      "name": "Argileh - GP&M",
-      "flavor": "Traube, Minze"
-    },
-    {
-      "name": "Argileh - Orange Mint",
-      "flavor": "Orange, Minze"
     },
     {
       "name": "Argileh Blonde - 2app Babylon",
@@ -2904,6 +2973,10 @@
       "flavor": "Traube, Beerenmix"
     },
     {
+      "name": "Argileh Blonde - GP&M",
+      "flavor": "Traube, Minze"
+    },
+    {
       "name": "Argileh Blonde - Green Power",
       "flavor": "Minze, Coolant"
     },
@@ -2921,7 +2994,17 @@
     },
     {
       "name": "Argileh Blonde - Omi",
-      "flavor": "Minze, Orange"
+      "flavor": "Minze, Orange",
+      "aliases": [
+        "Argileh Blonde - Orange Mint OG&M"
+      ]
+    },
+    {
+      "name": "Argileh Blonde - Orange Mint",
+      "flavor": "Orange, Minze",
+      "aliases": [
+        "Argileh Blonde - Og&m"
+      ]
     },
     {
       "name": "Argileh Blonde - Titan Smoke",
@@ -3092,12 +3175,16 @@
       "flavor": "Minze, Cantaloupe, Honeydew"
     },
     {
+      "name": "Azure Black Line - MexiCola",
+      "flavor": "Cola, Spice"
+    },
+    {
       "name": "Azure Black Line - Moscow Mule",
       "flavor": "Limette, Beer, Ingwer"
     },
     {
       "name": "Azure Black Line - Napa Grape",
-      "flavor": "Grape_white"
+      "flavor": "White_grape"
     },
     {
       "name": "Azure Black Line - Orange My Mind",
@@ -3110,6 +3197,10 @@
     {
       "name": "Azure Black Line - Sweet Summer Sun",
       "flavor": "Milch, Cereal, Citrus"
+    },
+    {
+      "name": "Azure Black Line - Twisted Tea Bag",
+      "flavor": "Zitrone, Tee"
     },
     {
       "name": "Azure Black Line - Ultra Violet",
@@ -3277,7 +3368,7 @@
     },
     {
       "name": "Azure Gold Line - Napa Grape",
-      "flavor": "Grape_white"
+      "flavor": "White_grape"
     },
     {
       "name": "Azure Gold Line - Orange My Mind",
@@ -3376,10 +3467,6 @@
       "flavor": "Zitrone"
     },
     {
-      "name": "Bad&Mad - Doggy Style",
-      "flavor": "Pfirsich, Menthol"
-    },
-    {
       "name": "Bad&Mad Blonde - Abu Grape Mnt",
       "flavor": "Minze, Traube"
     },
@@ -3404,12 +3491,16 @@
       "flavor": "Zimt, Kaugummi"
     },
     {
+      "name": "Bad&Mad Blonde - Doggy Style",
+      "flavor": "Pfirsich, Menthol"
+    },
+    {
       "name": "Bad&Mad Blonde - Flamingo",
       "flavor": "Mango, Grapefruit, Maracuja"
     },
     {
       "name": "Bad&Mad Blonde - Habibi 66",
-      "flavor": "Beerenmix, Honeydew_melon"
+      "flavor": "Beerenmix, Honeydew"
     },
     {
       "name": "Bad&Mad Blonde - Hardcore Nana",
@@ -3521,7 +3612,7 @@
     },
     {
       "name": "Banger (Burn) - Lambo",
-      "flavor": "Minze, Zitrone, Honeydew_melon"
+      "flavor": "Minze, Zitrone, Honeydew"
     },
     {
       "name": "Banger (Burn) - Lemon Tonic",
@@ -3676,8 +3767,16 @@
       "flavor": "Butter"
     },
     {
+      "name": "Baza Easy - Honeysuckle",
+      "flavor": "Blaubeere"
+    },
+    {
       "name": "Baza Easy - Milk",
       "flavor": "Milch"
+    },
+    {
+      "name": "Baza Easy - Mineral Water",
+      "flavor": "Lemonade"
     },
     {
       "name": "Baza Easy - Pan",
@@ -3685,7 +3784,11 @@
     },
     {
       "name": "Baza Easy - White Tea",
-      "flavor": "Tea_white"
+      "flavor": "White_tea"
+    },
+    {
+      "name": "Baza Easy - x Mattpear Pearblossom",
+      "flavor": "Pear_blossom"
     },
     {
       "name": "Baza Stronger - Kashmir",
@@ -3705,7 +3808,10 @@
     },
     {
       "name": "Blackburn - Ananas Shock",
-      "flavor": "Ananas"
+      "flavor": "Ananas",
+      "aliases": [
+        "Blackburn - Shok Anans"
+      ]
     },
     {
       "name": "Blackburn - Ananas Yogurt",
@@ -3777,7 +3883,10 @@
     },
     {
       "name": "Blackburn - Cherry Garden",
-      "flavor": "Kirsche"
+      "flavor": "Kirsche",
+      "aliases": [
+        "Blackburn - Chr Garden"
+      ]
     },
     {
       "name": "Blackburn - Cherry Shock",
@@ -3845,7 +3954,7 @@
     },
     {
       "name": "Blackburn - Green T",
-      "flavor": "Greentea"
+      "flavor": "Green_tea"
     },
     {
       "name": "Blackburn - Green Tea",
@@ -3909,7 +4018,7 @@
     },
     {
       "name": "Blackburn - Malibu",
-      "flavor": "Karamell, Erdbeere, Süß, Creamy"
+      "flavor": "Sahne, Erdbeere"
     },
     {
       "name": "Blackburn - Mamgo",
@@ -3929,11 +4038,14 @@
     },
     {
       "name": "Blackburn - Na Chille",
-      "flavor": "Ananas, Tangerines, Maracuja"
+      "flavor": "Ananas, Tangerine, Maracuja"
     },
     {
       "name": "Blackburn - Na Rasslabone",
-      "flavor": "Banane"
+      "flavor": "Banane",
+      "aliases": [
+        "Blackburn - Banana Souffle"
+      ]
     },
     {
       "name": "Blackburn - Nubella",
@@ -3941,7 +4053,7 @@
     },
     {
       "name": "Blackburn - Nutella",
-      "flavor": "Schokolade"
+      "flavor": "Schokolade, Haselnuss"
     },
     {
       "name": "Blackburn - Overdose",
@@ -3973,7 +4085,10 @@
     },
     {
       "name": "Blackburn - Pineapple Yogurt",
-      "flavor": "Ananas, Yogurt"
+      "flavor": "Ananas, Yogurt",
+      "aliases": [
+        "Blackburn - e.g. Ananas Yogurt"
+      ]
     },
     {
       "name": "Blackburn - Pistachio Ice Snow",
@@ -3986,6 +4101,10 @@
     {
       "name": "Blackburn - Pudding",
       "flavor": "Pudding, Vanille, Karamell"
+    },
+    {
+      "name": "Blackburn - Rainbow",
+      "flavor": "Skittles, Candy"
     },
     {
       "name": "Blackburn - Raserry",
@@ -4029,7 +4148,10 @@
     },
     {
       "name": "Blackburn - Sarkyt",
-      "flavor": "Beerenmix, Lemonade"
+      "flavor": "Beerenmix, Lemonade",
+      "aliases": [
+        "Blackburn - Саркыт"
+      ]
     },
     {
       "name": "Blackburn - Shok Raserry",
@@ -4037,7 +4159,10 @@
     },
     {
       "name": "Blackburn - Siberian Soda",
-      "flavor": "Lemonade"
+      "flavor": "Lemonade",
+      "aliases": [
+        "Blackburn - Sibirische Limonade"
+      ]
     },
     {
       "name": "Blackburn - Skittles",
@@ -4121,7 +4246,7 @@
     },
     {
       "name": "Blackburn Hit - Pear Action",
-      "flavor": "Birne, Pfirsich, Beeren"
+      "flavor": "Birne, Pfirsich, Beerenmix"
     },
     {
       "name": "Blackleaf - Cookie",
@@ -4153,7 +4278,7 @@
     },
     {
       "name": "Blaze - Black Lemenciaga",
-      "flavor": "Zitrone, Greentea"
+      "flavor": "Zitrone, Green_tea"
     },
     {
       "name": "Blaze - Black Namik",
@@ -4189,7 +4314,10 @@
     },
     {
       "name": "Blaze - Pampel Mu-Miez",
-      "flavor": "Grapefruit, Minze, Blutorange, Ice"
+      "flavor": "Grapefruit, Minze, Blutorange, Ice",
+      "aliases": [
+        "Blaze - Pampel Mu-Mieze"
+      ]
     },
     {
       "name": "Blaze - Preach",
@@ -4197,7 +4325,7 @@
     },
     {
       "name": "Blaze - Suavemente",
-      "flavor": "Green_tea, Brasilianische_guave"
+      "flavor": "Green_tea, Brazilian_guava"
     },
     {
       "name": "Blaze - White Heaven",
@@ -4237,7 +4365,7 @@
     },
     {
       "name": "Blue Horse - London Fog",
-      "flavor": "Grapefruit, Minze, Dragonfruit, Apfel"
+      "flavor": "Grapefruit, Minze, Dragon_fruit, Apfel"
     },
     {
       "name": "Blue Horse - Mango Blue",
@@ -4253,7 +4381,7 @@
     },
     {
       "name": "Blue Horse - North Lights",
-      "flavor": "Minze, Dragonfruit, Pfirsich, Orange"
+      "flavor": "Minze, Dragon_fruit, Pfirsich, Orange"
     },
     {
       "name": "Blue Horse - Palmyra",
@@ -4294,6 +4422,10 @@
     {
       "name": "Blue Horse - Wind of Amazon",
       "flavor": "Minze, Aprikose, Pfirsich, Ice"
+    },
+    {
+      "name": "Blur Mos - Sakura Peach",
+      "flavor": "Pfirsich, Cherry_blossom"
     },
     {
       "name": "Bonche Bartender - Clover Club",
@@ -4425,11 +4557,15 @@
     },
     {
       "name": "Bonche Base Line - Prunes",
-      "flavor": "Prunes"
+      "flavor": "Prune"
     },
     {
       "name": "Bonche Base Line - Raspberry",
       "flavor": "Himbeere"
+    },
+    {
+      "name": "Bonche Base Line - Raspberry Jam",
+      "flavor": "Himbeere, Jam"
     },
     {
       "name": "Bonche Base Line - Red Wine",
@@ -4452,6 +4588,10 @@
       "flavor": "Corn"
     },
     {
+      "name": "Bonche Base Line - Waffels",
+      "flavor": "Crispy_waffles, Schokolade, Vanille"
+    },
+    {
       "name": "Bonche Base Line - Whiskey",
       "flavor": "Whiskey"
     },
@@ -4469,15 +4609,15 @@
     },
     {
       "name": "Bonche China Exclusive - Green tea",
-      "flavor": "Greentea"
+      "flavor": "Green_tea"
     },
     {
       "name": "Bonche China Exclusive - Green tea & Grapefruit & Melissa",
-      "flavor": "Grapefruit, Zitrone, Greentea"
+      "flavor": "Grapefruit, Zitrone, Green_tea"
     },
     {
       "name": "Bonche China Exclusive - Green tea & Peach",
-      "flavor": "Pfirsich, Greentea"
+      "flavor": "Pfirsich, Green_tea"
     },
     {
       "name": "Bonche China Exclusive - Honey Wine",
@@ -4522,6 +4662,10 @@
     {
       "name": "Bonche Limited Edition - Santa Muerte Limited edition feat S.M.E.N.A.",
       "flavor": "Ananas, Limette"
+    },
+    {
+      "name": "Bonche Limited Edition - Tie Guan Yin",
+      "flavor": "Tee"
     },
     {
       "name": "Bonche Limited Edition - Werkbund",
@@ -4625,7 +4769,7 @@
     },
     {
       "name": "Bonche Select - Summer Fresh",
-      "flavor": "Wassermelone, Honeydew_melon, Minze"
+      "flavor": "Wassermelone, Honeydew, Minze"
     },
     {
       "name": "Bonche Select - Tropical Rum",
@@ -5120,6 +5264,14 @@
       "flavor": "Kirsche, Cola"
     },
     {
+      "name": "ByCandy - Coco Jamboo",
+      "flavor": "Kokosnuss, Blaubeere"
+    },
+    {
+      "name": "ByCandy - Dragon Ice",
+      "flavor": "Dragon_fruit, Cooling"
+    },
+    {
       "name": "ByCandy - GRP MNT",
       "flavor": "Minze, Traube"
     },
@@ -5140,8 +5292,15 @@
       "flavor": "Minze, Zitrone, Blaubeere"
     },
     {
+      "name": "ByCandy - Prince Of Africa",
+      "flavor": "Fruit_mix, Tropical_mix"
+    },
+    {
       "name": "ByCandy - SW",
-      "flavor": "Traube, Erdbeere"
+      "flavor": "Traube, Erdbeere",
+      "aliases": [
+        "ByCandy - Sweet Wonder"
+      ]
     },
     {
       "name": "ByCandy - SW Green",
@@ -5165,7 +5324,7 @@
     },
     {
       "name": "CapitalBra Smoke - Berlin Lebt",
-      "flavor": "Minze, Honeydew_melon, Maracuja"
+      "flavor": "Minze, Honeydew, Maracuja"
     },
     {
       "name": "CapitalBra Smoke - Berlin Lebt 2",
@@ -5197,7 +5356,7 @@
     },
     {
       "name": "CapitalBra Smoke - Melodien",
-      "flavor": "Red_berries"
+      "flavor": "Red_berry"
     },
     {
       "name": "CapitalBra Smoke - Na Na Na",
@@ -5525,7 +5684,7 @@
     },
     {
       "name": "Chabacco Medium - Exotic Fruits",
-      "flavor": "Mango, Dragonfruit, Maracuja"
+      "flavor": "Mango, Dragon_fruit, Maracuja"
     },
     {
       "name": "Chabacco Medium - Forest Berries",
@@ -5585,7 +5744,7 @@
     },
     {
       "name": "Chabacco Medium - Green Tea",
-      "flavor": "Greentea"
+      "flavor": "Green_tea"
     },
     {
       "name": "Chabacco Medium - Gummy Bears",
@@ -5625,7 +5784,7 @@
     },
     {
       "name": "Chabacco Medium - Jasmine Tea",
-      "flavor": "Jasmin, Greentea"
+      "flavor": "Jasmin, Green_tea"
     },
     {
       "name": "Chabacco Medium - Kiwi",
@@ -5917,7 +6076,7 @@
     },
     {
       "name": "Chabacco Strong - Dragonfruit",
-      "flavor": "Dragonfruit"
+      "flavor": "Dragon_fruit"
     },
     {
       "name": "Chabacco Strong - Earl Grey",
@@ -6025,7 +6184,7 @@
     },
     {
       "name": "Chaos Comic - Amore Mio",
-      "flavor": "Mango, Wassermelone, Honeydew_melon, Maracuja"
+      "flavor": "Mango, Wassermelone, Honeydew, Maracuja"
     },
     {
       "name": "Chaos Comic - Babylou",
@@ -6050,6 +6209,10 @@
     {
       "name": "Chaos Comic - Destiny",
       "flavor": "Papaya, Maracuja"
+    },
+    {
+      "name": "Chaos Comic - Funky Monkey",
+      "flavor": "Banane, Vanille, Zimt"
     },
     {
       "name": "Chaos Comic - Le Chef",
@@ -6101,7 +6264,7 @@
     },
     {
       "name": "Chaos Exclusive - Arabic Prince",
-      "flavor": "Dragonfruit, Red_berries, Menthol"
+      "flavor": "Dragon_fruit, Red_berry, Menthol"
     },
     {
       "name": "Chaos Exclusive - Cucumbra",
@@ -6121,7 +6284,7 @@
     },
     {
       "name": "Chaos Exclusive - Mr. Roboto",
-      "flavor": "Dragonfruit, Exotic_fruits"
+      "flavor": "Dragon_fruit, Exotic_fruits"
     },
     {
       "name": "Chaos Exclusive - Pinya",
@@ -6169,7 +6332,7 @@
     },
     {
       "name": "Chillma - 1 Love",
-      "flavor": "Erdbeere, Wild_berry, Honeydew_melon, Maracuja"
+      "flavor": "Erdbeere, Wild_berry, Honeydew, Maracuja"
     },
     {
       "name": "Chillma - 2 @pple",
@@ -6177,7 +6340,7 @@
     },
     {
       "name": "Chillma - Amore",
-      "flavor": "Wassermelone, Erdbeere, Honeydew_melon, Maracuja"
+      "flavor": "Wassermelone, Erdbeere, Honeydew, Maracuja"
     },
     {
       "name": "Chillma - An@n@s",
@@ -6185,7 +6348,7 @@
     },
     {
       "name": "Chillma - Bäääm!",
-      "flavor": "Ananas, Honeydew_melon"
+      "flavor": "Ananas, Honeydew"
     },
     {
       "name": "Chillma - Blueberr!",
@@ -6193,7 +6356,7 @@
     },
     {
       "name": "Chillma - Casanova",
-      "flavor": "Wassermelone, Pfirsich, Honeydew_melon"
+      "flavor": "Wassermelone, Pfirsich, Honeydew"
     },
     {
       "name": "Chillma - Cherr! Berr!",
@@ -6305,7 +6468,7 @@
     },
     {
       "name": "Cloud Smoke - Red Mystic",
-      "flavor": "Ice, Red_berries"
+      "flavor": "Ice, Red_berry"
     },
     {
       "name": "Craftium - Blackberree",
@@ -6317,7 +6480,7 @@
     },
     {
       "name": "Craftium - Jasmn",
-      "flavor": "Jasmine_tea"
+      "flavor": "Jasmin"
     },
     {
       "name": "Craftium - Leechi",
@@ -6333,15 +6496,23 @@
     },
     {
       "name": "Craftium - Redical",
-      "flavor": "Red_berries"
+      "flavor": "Red_berry"
     },
     {
       "name": "Craftium - Tirami",
-      "flavor": "Tiramisu, Chocolate_dark"
+      "flavor": "Tiramisu, Dark_chocolate"
     },
     {
       "name": "Craftium - Wildy Strawbs",
       "flavor": "Erdbeere"
+    },
+    {
+      "name": "Craftium Black - Hazenud",
+      "flavor": "Haselnuss"
+    },
+    {
+      "name": "Craftium Black - Viole",
+      "flavor": "Violet"
     },
     {
       "name": "Craftium Origin - Craftbary",
@@ -6357,7 +6528,7 @@
     },
     {
       "name": "Darkside Base - Astro Tea",
-      "flavor": "Zitrone, Greentea"
+      "flavor": "Zitrone, Green_tea"
     },
     {
       "name": "Darkside Base - Barberry Gum",
@@ -6406,6 +6577,10 @@
     {
       "name": "Darkside Base - Bounty Hunter",
       "flavor": "Kokosnuss"
+    },
+    {
+      "name": "Darkside Base - Breaking Red",
+      "flavor": "Granatapfel"
     },
     {
       "name": "Darkside Base - Chry Rocks",
@@ -6489,7 +6664,7 @@
     },
     {
       "name": "Darkside Base - Fruity Dust",
-      "flavor": "Dragonfruit"
+      "flavor": "Dragon_fruit"
     },
     {
       "name": "Darkside Base - Generis Cherry",
@@ -6557,7 +6732,7 @@
     },
     {
       "name": "Darkside Base - Mango Lassi",
-      "flavor": "Mango, Yoghurt"
+      "flavor": "Mango, Yogurt"
     },
     {
       "name": "Darkside Base - Mary Jane",
@@ -6673,7 +6848,7 @@
     },
     {
       "name": "Darkside Base - Waffle Shuffle",
-      "flavor": "Waffles, Zitrone"
+      "flavor": "Waffle, Zitrone"
     },
     {
       "name": "Darkside Base - Wild Forest",
@@ -6685,15 +6860,15 @@
     },
     {
       "name": "Darkside China Exclusive - Elderberry Tea",
-      "flavor": "Greentea"
+      "flavor": "Green_tea"
     },
     {
       "name": "Darkside China Exclusive - Juniper Tea",
-      "flavor": "Pine, Juniper, Greentea"
+      "flavor": "Pine, Juniper, Green_tea"
     },
     {
       "name": "Darkside China Exclusive - Lilac Tea",
-      "flavor": "Greentea"
+      "flavor": "Green_tea"
     },
     {
       "name": "Darkside China Exclusive - Milk Oolong",
@@ -6740,7 +6915,7 @@
       "flavor": "Jasmin, Green_tea"
     },
     {
-      "name": "Darkside core - Deus",
+      "name": "Darkside Core - Deus",
       "flavor": "Whiskey"
     },
     {
@@ -6748,7 +6923,7 @@
       "flavor": "Honig"
     },
     {
-      "name": "Darkside core - I Granny",
+      "name": "Darkside Core - I Granny",
       "flavor": "Grüner Apfel"
     },
     {
@@ -6768,6 +6943,10 @@
       "flavor": "Citrus_zest"
     },
     {
+      "name": "Darkside Core - Limited Edition Forever Young",
+      "flavor": "Alcohol, Kirsche, Coolant"
+    },
+    {
       "name": "Darkside Core - MG Assi 2.0",
       "flavor": "Mango"
     },
@@ -6785,7 +6964,11 @@
     },
     {
       "name": "Darkside Core - Rivers of blood",
-      "flavor": "Tomato, Spices, Vodka"
+      "flavor": "Tomato, Spice, Vodka"
+    },
+    {
+      "name": "Darkside Core - Salbei",
+      "flavor": "Sage"
     },
     {
       "name": "Darkside Core - Starlime",
@@ -6913,11 +7096,11 @@
     },
     {
       "name": "Darkside Sabotage - Evil Lime",
-      "flavor": "Limette, Yoghurt"
+      "flavor": "Limette, Yogurt"
     },
     {
       "name": "Darkside Sabotage - Indigo",
-      "flavor": "Beerenmix, Yoghurt"
+      "flavor": "Beerenmix, Yogurt"
     },
     {
       "name": "Darkside Sabotage - Kashmir",
@@ -7089,7 +7272,7 @@
     },
     {
       "name": "Darkside Xperience - Granade Arcade",
-      "flavor": "Granatapfel, Yoghurt"
+      "flavor": "Granatapfel, Yogurt"
     },
     {
       "name": "Darkside Xperience - Grape & Furious",
@@ -7098,6 +7281,10 @@
     {
       "name": "Darkside Xperience - Lime Up",
       "flavor": "Limette"
+    },
+    {
+      "name": "Darkside Xperience - Limonchampion",
+      "flavor": "Limoncello"
     },
     {
       "name": "Darkside Xperience - Maraschini",
@@ -7145,7 +7332,7 @@
     },
     {
       "name": "Darkside Xperience - Ultimate Peach",
-      "flavor": "Pfirsich, Yoghurt"
+      "flavor": "Pfirsich, Yogurt"
     },
     {
       "name": "Darkside Xperience - Urban Gin",
@@ -7169,7 +7356,7 @@
     },
     {
       "name": "Deus - Black JI",
-      "flavor": "Vanille, Ice_cream, Safran"
+      "flavor": "Vanille, Ice_cream, Saffron"
     },
     {
       "name": "Deus - Blackberry Wine",
@@ -7248,6 +7435,10 @@
       "flavor": "Grüner Apfel"
     },
     {
+      "name": "Deus - Guava Lychee",
+      "flavor": "Guave, Litschi"
+    },
+    {
       "name": "Deus - Guinness",
       "flavor": "Beer, Malt, Schokolade"
     },
@@ -7313,11 +7504,15 @@
     },
     {
       "name": "Deus - Pine",
-      "flavor": "Pine, Needles"
+      "flavor": "Pine, Needle"
     },
     {
       "name": "Deus - Pineapple Mango",
       "flavor": "Mango, Ananas"
+    },
+    {
+      "name": "Deus - Pink Skittles",
+      "flavor": "Skittles"
     },
     {
       "name": "Deus - Pistachio Ice",
@@ -7368,6 +7563,10 @@
       "flavor": "Erdbeere"
     },
     {
+      "name": "Deus - Sugar Lemon",
+      "flavor": "Lemon_candy"
+    },
+    {
       "name": "Deus - SUR PINEPL",
       "flavor": "Ananas, Sour"
     },
@@ -7396,6 +7595,10 @@
       "flavor": "Wassermelone, Ice, Menthol"
     },
     {
+      "name": "Deus - White Peach",
+      "flavor": "Pfirsich"
+    },
+    {
       "name": "Deus - Wild Berries",
       "flavor": "Berry_mix"
     },
@@ -7404,8 +7607,24 @@
       "flavor": "Citrus, Yuzu"
     },
     {
+      "name": "Deus Cigar - Cigar 1",
+      "flavor": "Tobacco"
+    },
+    {
       "name": "Deus Cigar - Cigar 2",
       "flavor": "Mandel, Schokolade, Seeds, Tonga"
+    },
+    {
+      "name": "Deus Cigar - Cigar 3",
+      "flavor": "Tobacco"
+    },
+    {
+      "name": "Deus Cigar - Dynamit",
+      "flavor": "Cigar"
+    },
+    {
+      "name": "Deus Cigar - Fire Horse",
+      "flavor": "Perfume, Cigar"
     },
     {
       "name": "Deus Cigar - Gordon Nicaragua",
@@ -7416,12 +7635,72 @@
       "flavor": "Tobacco, Wood"
     },
     {
+      "name": "Deus Cigar - Hookah Cigar Second Higher Education",
+      "flavor": "Tobacco"
+    },
+    {
       "name": "Deus Cigar - Sumatra",
       "flavor": "Tobacco, Earth, Leather"
     },
     {
+      "name": "Deus Cigar - TSAR Hookah Cigar black",
+      "flavor": "Perfume, Wood, Dried_fruit, Dough, Dark_chocolate, Nut"
+    },
+    {
+      "name": "Deus Perfume - 100%",
+      "flavor": "Perfume"
+    },
+    {
+      "name": "Deus Perfume - Balenciaga 100%",
+      "flavor": "Perfume"
+    },
+    {
       "name": "Deus Perfume - Black Afgano",
       "flavor": "Kaffee, Incense, Grass"
+    },
+    {
+      "name": "Deus Perfume - Bloody Wood",
+      "flavor": "Perfume"
+    },
+    {
+      "name": "Deus Perfume - Buio",
+      "flavor": "Perfume"
+    },
+    {
+      "name": "Deus Perfume - But not Today",
+      "flavor": "Perfume"
+    },
+    {
+      "name": "Deus Perfume - Ganymed",
+      "flavor": "Perfume"
+    },
+    {
+      "name": "Deus Perfume - Hardkor",
+      "flavor": "Black_currant, White_grapefruit, Leather, Lily, Orchid, Ud, Benzoin, Olibanum"
+    },
+    {
+      "name": "Deus Perfume - Last Season",
+      "flavor": "Perfume"
+    },
+    {
+      "name": "Deus Perfume - Oud for Happiness",
+      "flavor": "Perfume"
+    },
+    {
+      "name": "Deus Perfume - Psychedelic Love",
+      "flavor": "Perfume"
+    },
+    {
+      "name": "Deus Perfume - The Voice of the Snake",
+      "flavor": "Perfume"
+    },
+    {
+      "name": "Deus Perfume - Vanilla Blend",
+      "flavor": "Perfume"
+    },
+    {
+      "name": "Deus Perfume - Varanasi",
+      "flavor": "Perfume"
     },
     {
       "name": "Dogma Cigar Punk - Aleister Crowley",
@@ -7452,8 +7731,16 @@
       "flavor": "Wassermelone, Ice"
     },
     {
+      "name": "Dogma Cigar Punk - Grape Fanta",
+      "flavor": "Grape_soda"
+    },
+    {
       "name": "Dogma Cigar Punk - Gummy Bears",
       "flavor": "Ananas, Candy, Gummy_bear"
+    },
+    {
+      "name": "Dogma Cigar Punk - Italmas",
+      "flavor": "Flower"
     },
     {
       "name": "Dogma Cigar Punk - Kind Apple",
@@ -7521,7 +7808,11 @@
     },
     {
       "name": "Dogma Cigar Punk - Sakura",
-      "flavor": "Kirsche"
+      "flavor": "Cherry_blossom"
+    },
+    {
+      "name": "Dogma Cigar Punk - Udmurt",
+      "flavor": "Herbal"
     },
     {
       "name": "Dogma Cigar Punk - White Semi-Sweet",
@@ -7540,8 +7831,16 @@
       "flavor": "Lavender, Tobacco"
     },
     {
+      "name": "Dogma Hookah Cigar - Alangasar",
+      "flavor": "Wood, Earth, Nut"
+    },
+    {
       "name": "Dogma Hookah Cigar - Andre the Giant",
       "flavor": "Pepper, Tobacco"
+    },
+    {
+      "name": "Dogma Hookah Cigar - Ruben Dario",
+      "flavor": "Wood, Leather, Spice, Dried_fruit"
     },
     {
       "name": "Dogma Limited - Marinated Tomato",
@@ -7626,6 +7925,10 @@
     {
       "name": "Dogma Parfum - Black Orchid",
       "flavor": "Floral, Vanille, Spice, Schokolade"
+    },
+    {
+      "name": "Dogma Parfum - Diptyk Lente",
+      "flavor": "Perfume"
     },
     {
       "name": "Dogma Parfum - Guerlinade for Her",
@@ -7721,7 +8024,10 @@
     },
     {
       "name": "Dozaj black - PINK B*CH",
-      "flavor": "Himbeere, Erdbeere, Grapefruit"
+      "flavor": "Himbeere, Erdbeere, Grapefruit",
+      "aliases": [
+        "Dozaj black - Pink Bitch"
+      ]
     },
     {
       "name": "Dozaj Black - Pink B*ch",
@@ -7913,7 +8219,7 @@
     },
     {
       "name": "Duft Solo - Dragon Fruit",
-      "flavor": "Dragonfruit"
+      "flavor": "Dragon_fruit"
     },
     {
       "name": "Duft Solo - Earl Grey",
@@ -8161,7 +8467,7 @@
     },
     {
       "name": "Duft Solo - Scotch Whisky",
-      "flavor": "Whisky"
+      "flavor": "Whiskey"
     },
     {
       "name": "Duft Solo - Sour Peach",
@@ -8286,6 +8592,10 @@
     {
       "name": "Dunja - Strawbelly Black",
       "flavor": "Erdbeere, Gummy_bear"
+    },
+    {
+      "name": "Electro Smog - Big Dreams",
+      "flavor": "Vanille, Karamell, Pistazie"
     },
     {
       "name": "Electro Smog - Blue Magic",
@@ -8833,7 +9143,7 @@
     },
     {
       "name": "Everest - Jager",
-      "flavor": "Spices, Liqueur, Herbs"
+      "flavor": "Spice, Liqueur, Herbs"
     },
     {
       "name": "Everest - Japona Lilic",
@@ -9044,6 +9354,10 @@
       "flavor": "Zitrone"
     },
     {
+      "name": "Fumari Blonde Leaf - Lumin Luv",
+      "flavor": "Citrus, Vanille, Cake, Sugar"
+    },
+    {
       "name": "Fumari Blonde Leaf - Mandarin Zest",
       "flavor": "Mandarin"
     },
@@ -9205,7 +9519,7 @@
     },
     {
       "name": "GRT - Redstory",
-      "flavor": "Erdbeere, Traube, Cassis"
+      "flavor": "Erdbeere, Traube, Black_currant"
     },
     {
       "name": "Hide - Forrest Bounty",
@@ -9264,6 +9578,14 @@
       "flavor": "Ananas, Mango"
     },
     {
+      "name": "Holster - Drachenzunge",
+      "flavor": "Blaubeere, Süß"
+    },
+    {
+      "name": "Holster - Habibo",
+      "flavor": "Cola, Winegum"
+    },
+    {
       "name": "Holster - Lady Peggy",
       "flavor": "Erdbeere, Cotton_candy"
     },
@@ -9293,11 +9615,11 @@
     },
     {
       "name": "Holster Classic - Grp 2.0",
-      "flavor": "Traube, Ice, Grape_white"
+      "flavor": "Traube, Ice, White_grape"
     },
     {
       "name": "Holster Classic - Grpe MNT",
-      "flavor": "Traube, Grape_white"
+      "flavor": "Traube, White_grape"
     },
     {
       "name": "Holster Classic - Twenty Five",
@@ -9313,7 +9635,7 @@
     },
     {
       "name": "Holster Cream - Smurf Daddy",
-      "flavor": "Beerenmix, Yoghurt"
+      "flavor": "Beerenmix, Yogurt"
     },
     {
       "name": "Holster Cream - Unicorn",
@@ -9357,7 +9679,7 @@
     },
     {
       "name": "Holster Noir - GRP MNT",
-      "flavor": "Traube, Grape_white"
+      "flavor": "Traube, White_grape"
     },
     {
       "name": "Holster Noir - Ice Kaktuz",
@@ -9521,7 +9843,7 @@
     },
     {
       "name": "HookahSqueeze - Sweet Melon",
-      "flavor": "Honeydew_melon"
+      "flavor": "Honeydew"
     },
     {
       "name": "HookahSqueeze - Two Apples",
@@ -9533,7 +9855,7 @@
     },
     {
       "name": "HookahSqueeze - White Grape",
-      "flavor": "Grape_white"
+      "flavor": "White_grape"
     },
     {
       "name": "HookahSqueeze Dschinni x Squeeze - Booster Black Fresh",
@@ -9576,6 +9898,10 @@
       "flavor": "Ingwer, Maracuja, Elderberry"
     },
     {
+      "name": "Hookain - Papa Ya Mongo",
+      "flavor": "Papaya, Mango"
+    },
+    {
       "name": "Hookain - Prof. Popsi",
       "flavor": "Cola, Kirsche"
     },
@@ -9589,7 +9915,7 @@
     },
     {
       "name": "Hookain - Wildbae Yogi",
-      "flavor": "Milch, Yoghurt, Wild_berry_mix"
+      "flavor": "Milch, Yogurt, Wild_berry_mix"
     },
     {
       "name": "Hookain - Yogi Pic",
@@ -9624,6 +9950,10 @@
       "flavor": "Zimt, Apfel, Cake"
     },
     {
+      "name": "Hookain Blonde - Bertehre rr",
+      "flavor": "Erdbeere, Grapefruit"
+    },
+    {
       "name": "Hookain Blonde - Blue and Black Anus",
       "flavor": "Blaubeere, Brombeere, Anise"
     },
@@ -9656,6 +9986,10 @@
       "flavor": "Birne, Apfel, Energy_drink, Ingwer"
     },
     {
+      "name": "Hookain Blonde - Granny Pump",
+      "flavor": "Apfel, Pumpkin, Grüner Apfel"
+    },
+    {
       "name": "Hookain Blonde - Gray Mind",
       "flavor": "Minze, Traube"
     },
@@ -9680,8 +10014,16 @@
       "flavor": "Kirsche, Blaubeere, Candy"
     },
     {
+      "name": "Hookain Blonde - Lemenciaga",
+      "flavor": "Zitrone, Green_tea"
+    },
+    {
       "name": "Hookain Blonde - Matschy Mongo",
       "flavor": "Mango, Green_tea"
+    },
+    {
+      "name": "Hookain Blonde - Mellionair",
+      "flavor": "Wassermelone, Limette, Litschi, Ice"
     },
     {
       "name": "Hookain Blonde - One Night in Valencia",
@@ -9724,6 +10066,10 @@
       "flavor": "Grapefruit, Aprikose, Pfirsich, Blutorange, Guave"
     },
     {
+      "name": "Hookain Blonde - Smint",
+      "flavor": "Minze, Spearmint_gum, Menthol, Eucalyptus"
+    },
+    {
       "name": "Hookain Blonde - Smokey Dokey",
       "flavor": "Keks, Bacon"
     },
@@ -9742,6 +10088,10 @@
     {
       "name": "Hookain Blonde - Spiced Lean",
       "flavor": "Mango, Black_tea, Bergamot, Ice_tea"
+    },
+    {
+      "name": "Hookain Blonde - Vantanaz",
+      "flavor": "Mango, Grapefruit, Pfirsich, Ananas"
     },
     {
       "name": "Hookain Blonde - Virgin Batluva",
@@ -9865,7 +10215,7 @@
     },
     {
       "name": "Hookain FYLaw Dark - Preach",
-      "flavor": "Pfirsich, Sugar, Cane_sugar, Greentea"
+      "flavor": "Pfirsich, Sugar, Cane_sugar, Green_tea"
     },
     {
       "name": "Hookain FYLaw Dark - White Caek",
@@ -10017,7 +10367,7 @@
     },
     {
       "name": "Hooligan - Healthy Standard",
-      "flavor": "Zitrone, Ingwer, Greentea"
+      "flavor": "Zitrone, Ingwer, Green_tea"
     },
     {
       "name": "Hooligan - Hero",
@@ -10149,7 +10499,7 @@
     },
     {
       "name": "Hooligan - Young",
-      "flavor": "Zitrone, Greentea"
+      "flavor": "Zitrone, Green_tea"
     },
     {
       "name": "Hooligan - Zero",
@@ -10161,7 +10511,7 @@
     },
     {
       "name": "Hooligan Hard - Bad Boy",
-      "flavor": "Tobacco, Spices"
+      "flavor": "Tobacco, Spice"
     },
     {
       "name": "Hooligan Hard - Banger",
@@ -10177,7 +10527,7 @@
     },
     {
       "name": "Hooligan Hard - Chief",
-      "flavor": "Spices"
+      "flavor": "Spice"
     },
     {
       "name": "Hooligan Hard - Elite",
@@ -10185,7 +10535,7 @@
     },
     {
       "name": "Hooligan Hard - Gangsta",
-      "flavor": "Dragonfruit"
+      "flavor": "Dragon_fruit"
     },
     {
       "name": "Hooligan Hard - Green Queen",
@@ -10449,7 +10799,7 @@
     },
     {
       "name": "JAM - Dragonfruit",
-      "flavor": "Dragonfruit"
+      "flavor": "Dragon_fruit"
     },
     {
       "name": "JAM - Earl Grey",
@@ -10489,7 +10839,7 @@
     },
     {
       "name": "JAM - Green Tea",
-      "flavor": "Herbal, Greentea"
+      "flavor": "Herbal, Green_tea"
     },
     {
       "name": "JAM - Guava",
@@ -10625,7 +10975,7 @@
     },
     {
       "name": "Jent Alcohol Line - 40000 Irish Cows",
-      "flavor": "Sahne, Whisky"
+      "flavor": "Sahne, Whiskey"
     },
     {
       "name": "Jent Alcohol Line - Aprl & Grnt",
@@ -10637,7 +10987,7 @@
     },
     {
       "name": "Jent Alcohol Line - Bourbon",
-      "flavor": "Vanille, Whisky, Corn, Oak"
+      "flavor": "Vanille, Whiskey, Corn, Oak"
     },
     {
       "name": "Jent Alcohol Line - Champagne",
@@ -10652,6 +11002,10 @@
       "flavor": "Limette, Vodka"
     },
     {
+      "name": "Jent Alcohol Line - Forest Berry Liqueur",
+      "flavor": "Himbeere, Cranberry, Juniper"
+    },
+    {
       "name": "Jent Alcohol Line - Gin Air",
       "flavor": "Gin"
     },
@@ -10662,6 +11016,10 @@
     {
       "name": "Jent Alcohol Line - Green Witch",
       "flavor": "Absinth, Vermouth, Anise"
+    },
+    {
+      "name": "Jent Alcohol Line - Havana 29",
+      "flavor": "Limette, Minze, Rum"
     },
     {
       "name": "Jent Alcohol Line - Jagerhaus",
@@ -10705,7 +11063,11 @@
     },
     {
       "name": "Jent Cigar Line - Amber Shade",
-      "flavor": "Alcohol, Whisky, Oak"
+      "flavor": "Alcohol, Whiskey, Oak"
+    },
+    {
+      "name": "Jent Cigar Line - Coconut Cream",
+      "flavor": "Kokosnuss, Sahne"
     },
     {
       "name": "Jent Cigar Line - Dry White",
@@ -10717,7 +11079,11 @@
     },
     {
       "name": "Jent Cigar Line - Single Malt",
-      "flavor": "Peat, Whisky, Oak"
+      "flavor": "Peat, Whiskey, Oak"
+    },
+    {
+      "name": "Jent Cigar Line - Triple Citrus",
+      "flavor": "Orange, Limette, Citrus"
     },
     {
       "name": "Jent Classic Line - Almond",
@@ -10780,6 +11146,10 @@
       "flavor": "Cranberry"
     },
     {
+      "name": "Jent Classic Line - Crrnt Wow",
+      "flavor": "Red_currant"
+    },
+    {
       "name": "Jent Classic Line - Dark Chocolate",
       "flavor": "Schokolade"
     },
@@ -10805,7 +11175,7 @@
     },
     {
       "name": "Jent Classic Line - Green Tea",
-      "flavor": "Greentea"
+      "flavor": "Green_tea"
     },
     {
       "name": "Jent Classic Line - Guava",
@@ -10822,6 +11192,10 @@
     {
       "name": "Jent Classic Line - Ice",
       "flavor": "Menthol"
+    },
+    {
+      "name": "Jent Classic Line - Industry Legend",
+      "flavor": "Nectarine, Apfel, Anise"
     },
     {
       "name": "Jent Classic Line - Joker",
@@ -10924,6 +11298,10 @@
       "flavor": "Erdbeere, Basilikum, Bergamot"
     },
     {
+      "name": "Jent Classic Line - Zabava",
+      "flavor": "Aloe_vera, Erdbeere, Kiwi"
+    },
+    {
       "name": "Jent Herbal - Jamaica 4:19",
       "flavor": "Floral_mix, Herbs"
     },
@@ -10984,6 +11362,10 @@
       "flavor": "Thyme"
     },
     {
+      "name": "Jibiar - Dejavu",
+      "flavor": "Wassermelone, Melon_yellow, Vanille, Ice"
+    },
+    {
       "name": "Jookah - 2 APES",
       "flavor": "Doppelapfel, Anise"
     },
@@ -11041,7 +11423,7 @@
     },
     {
       "name": "Joy - Jasmino",
-      "flavor": "Jasmin, Beerenmix, Greentea"
+      "flavor": "Jasmin, Beerenmix, Green_tea"
     },
     {
       "name": "Joy - Lemon Brothers",
@@ -11113,7 +11495,7 @@
     },
     {
       "name": "Kaja - Cha Verde",
-      "flavor": "Greentea"
+      "flavor": "Green_tea"
     },
     {
       "name": "Kaja - Cold Ruby",
@@ -11129,7 +11511,7 @@
     },
     {
       "name": "Kaja - Kernamel",
-      "flavor": "Karamell, Candy"
+      "flavor": "Karamell, Popcorn, Salt"
     },
     {
       "name": "Kaja - Mandarling",
@@ -11196,6 +11578,10 @@
       "flavor": "Zitrone, Zest, Sour"
     },
     {
+      "name": "Khan Burley - Marcuja",
+      "flavor": "Maracuja"
+    },
+    {
       "name": "Khan Burley - Mint",
       "flavor": "Minze, Pepper"
     },
@@ -11226,6 +11612,10 @@
     {
       "name": "Khan Burley - Pistachio",
       "flavor": "Pistazie, Nut"
+    },
+    {
+      "name": "Khan Burley - Pomeberry Chai",
+      "flavor": "Granatapfel, Tee"
     },
     {
       "name": "Khan Burley - Rare Pear",
@@ -11313,11 +11703,11 @@
     },
     {
       "name": "Kismet - Black Elixir",
-      "flavor": "Jasmin, Spices, Flower"
+      "flavor": "Jasmin, Spice, Flower"
     },
     {
       "name": "Kismet - Black Falim",
-      "flavor": "Limette, Zitrone, Spices"
+      "flavor": "Limette, Zitrone, Spice"
     },
     {
       "name": "Kismet - Black Flowers",
@@ -11397,7 +11787,7 @@
     },
     {
       "name": "Kismet - Black Paan",
-      "flavor": "Spices, Paan"
+      "flavor": "Spice, Paan"
     },
     {
       "name": "Kismet - Black Peach",
@@ -11464,12 +11854,20 @@
       "flavor": "Pfirsich, Tea_hibiscus, Black_tea"
     },
     {
+      "name": "Kismet - Cherry Blossom",
+      "flavor": "Cherry_blossom"
+    },
+    {
       "name": "Kismet - Coffee Cardamom",
       "flavor": "Vanille, Kaffee, Cardamom"
     },
     {
       "name": "Kismet - Elysium",
       "flavor": "Wood, Fresh, Flower"
+    },
+    {
+      "name": "Kismet - Exotica",
+      "flavor": "Beerenmix, Exotic_fruits"
     },
     {
       "name": "Kismet - Frozen Rose",
@@ -11485,11 +11883,11 @@
     },
     {
       "name": "Kismet - Veritas",
-      "flavor": "Spices"
+      "flavor": "Spice"
     },
     {
       "name": "Kismet - Walhalla",
-      "flavor": "Spices, Walnut"
+      "flavor": "Spice, Walnut"
     },
     {
       "name": "Kismet - Wild Cherry",
@@ -11501,7 +11899,10 @@
     },
     {
       "name": "Kismet Al Kashmir Edition - AK NEK",
-      "flavor": null
+      "flavor": null,
+      "aliases": [
+        "Kismet Al Kashmir Edition - AK Nektar"
+      ]
     },
     {
       "name": "Kismet Al Kashmir Edition - AK Orient Tea",
@@ -11737,7 +12138,7 @@
     },
     {
       "name": "Legacy Smoke - Gönnjamin",
-      "flavor": "Minze, Wassermelone, Orange, Honeydew_melon, Maracuja"
+      "flavor": "Minze, Wassermelone, Orange, Honeydew, Maracuja"
     },
     {
       "name": "Legacy Smoke - La Vida Koka",
@@ -11928,8 +12329,12 @@
       "flavor": "Erdbeere, Kirsche, Himbeere, Red_currant"
     },
     {
-      "name": "Maduro - B. Afgan",
-      "flavor": "Kaffee, Sandalwood, Spices, Vanille"
+      "name": "Maduro - Askara",
+      "flavor": "Mango, Oak, Cigar"
+    },
+    {
+      "name": "Maduro - Aventus",
+      "flavor": "Ananas, Bergamot, Black_currant, Oak, Vanille, Sandalwood, Jasmin"
     },
     {
       "name": "Maduro - Chek",
@@ -11940,7 +12345,31 @@
       "flavor": "Ananas, Kokosnuss, Rum, Mandel, Sahne"
     },
     {
-      "name": "Maduro Parfum Line - Tanzan",
+      "name": "Maduro - Lebowsk",
+      "flavor": "Sahne, Kaffee, Alcohol"
+    },
+    {
+      "name": "Maduro - Matca",
+      "flavor": "Matcha_, Cheese, Mascarpone, Vanille"
+    },
+    {
+      "name": "Maduro - Morntau",
+      "flavor": "Green_tea, Yuzu, Bergamot, Mango"
+    },
+    {
+      "name": "Maduro - Sakur",
+      "flavor": "Schokolade, Vanille, Cigar, Cherry_blossom"
+    },
+    {
+      "name": "Maduro Perfume - B. Afgan",
+      "flavor": "Kaffee, Sandalwood, Spice, Vanille"
+    },
+    {
+      "name": "Maduro Perfume - Million",
+      "flavor": "Orange, Grapefruit, Zimt, Rose, Menthol, Ingwer, Cardamom, Sandalwood, Karamell"
+    },
+    {
+      "name": "Maduro Perfume - Tanzan",
       "flavor": "Pfirsich, Himbeere, Black_currant, Maracuja, Jasmin, Sandalwood, Karamell"
     },
     {
@@ -11949,7 +12378,7 @@
     },
     {
       "name": "Maridan Blonde - Alpine Rush",
-      "flavor": "Gurke, Honeydew_melon"
+      "flavor": "Gurke, Honeydew"
     },
     {
       "name": "Maridan Blonde - Beach Vibes",
@@ -11981,7 +12410,7 @@
     },
     {
       "name": "Maridan Blonde - Mono",
-      "flavor": "Honeydew_melon"
+      "flavor": "Honeydew"
     },
     {
       "name": "Maridan Blonde - Nostalgia",
@@ -12034,6 +12463,26 @@
     {
       "name": "Maridan Dark - Tingle Tangle Dark",
       "flavor": "Grapefruit, Limette, Maracuja"
+    },
+    {
+      "name": "Marinage Cigar - Catharina the greates",
+      "flavor": "Cigar, Herbal"
+    },
+    {
+      "name": "Marinage Cigar - Incident in Otsu",
+      "flavor": "Cigar"
+    },
+    {
+      "name": "Marinage Cigar - Nikolay II",
+      "flavor": "Cigar"
+    },
+    {
+      "name": "Marinage Cigar - Romanovs",
+      "flavor": "Cigar"
+    },
+    {
+      "name": "Marinage Cigar - Volnokazachya Zapoveden",
+      "flavor": "Cigar"
     },
     {
       "name": "Marvbacco 1",
@@ -12101,7 +12550,7 @@
     },
     {
       "name": "Matt Pear MattPear - Dragon Fruit",
-      "flavor": "Dragonfruit"
+      "flavor": "Dragon_fruit"
     },
     {
       "name": "Matt Pear MattPear - Earl Grey",
@@ -12272,6 +12721,14 @@
       "flavor": "Wassermelone, Süß"
     },
     {
+      "name": "Mazaya - Lemon",
+      "flavor": "Zitrone"
+    },
+    {
+      "name": "Mazaya - Mint",
+      "flavor": "Minze"
+    },
+    {
       "name": "MBM Blonde - Denk an mich",
       "flavor": "Ananas, Kokosnuss, Pina_colada"
     },
@@ -12281,7 +12738,7 @@
     },
     {
       "name": "MBM Blonde - Hazzar",
-      "flavor": "Dragonfruit, Ice, Lemonade"
+      "flavor": "Dragon_fruit, Ice, Lemonade"
     },
     {
       "name": "MBM Blonde - Himiko",
@@ -12289,11 +12746,11 @@
     },
     {
       "name": "MBM Blonde - Himiko küsst Hazzar",
-      "flavor": "Limette, Dragonfruit, Kiwi, Himbeere, Lemonade"
+      "flavor": "Limette, Dragon_fruit, Kiwi, Himbeere, Lemonade"
     },
     {
       "name": "MBM Blonde - Kiyoshi",
-      "flavor": "Dragonfruit, Blutorange, Ice"
+      "flavor": "Dragon_fruit, Blutorange, Ice"
     },
     {
       "name": "MBM Blonde - Komaki",
@@ -12356,6 +12813,10 @@
       "flavor": "Limette, Minze"
     },
     {
+      "name": "Mixto - Katt kitt",
+      "flavor": "Milch, Schokolade, Waffle"
+    },
+    {
       "name": "Mixto - Peer Green App",
       "flavor": "Birne, Apfel"
     },
@@ -12366,6 +12827,10 @@
     {
       "name": "Mixto - Tangoman",
       "flavor": "Mandarin, Mango, Minze"
+    },
+    {
+      "name": "Mixto - White Heaven",
+      "flavor": "Vanille, Ice_cream, Black_currant"
     },
     {
       "name": "Moe's Blonde - Blue Beast",
@@ -12669,7 +13134,7 @@
     },
     {
       "name": "Muassel Medium - Green Tea",
-      "flavor": "Greentea"
+      "flavor": "Green_tea"
     },
     {
       "name": "Muassel Medium - Guamango",
@@ -12801,11 +13266,11 @@
     },
     {
       "name": "Muassel Strong - Dark Chocolate",
-      "flavor": "Chocolate_dark"
+      "flavor": "Dark_chocolate"
     },
     {
       "name": "Muassel Strong - Dragon Fruit",
-      "flavor": "Dragonfruit"
+      "flavor": "Dragon_fruit"
     },
     {
       "name": "Muassel Strong - Earl Grey",
@@ -12933,7 +13398,7 @@
     },
     {
       "name": "MustH - Brri Ors",
-      "flavor": "Lemonade, Berry_mix"
+      "flavor": "Kirsche, Himbeere, Cranberry"
     },
     {
       "name": "MustH - C Pritz",
@@ -13032,6 +13497,10 @@
       "flavor": "Ananas, Maracuja"
     },
     {
+      "name": "MustH - Kokko",
+      "flavor": "Schokolade, Marshmallow"
+    },
+    {
       "name": "MustH - Koko Dream",
       "flavor": "Kokosnuss, Milch, Vanille"
     },
@@ -13058,6 +13527,10 @@
     {
       "name": "MustH - Maggo Sling",
       "flavor": "Mango"
+    },
+    {
+      "name": "MustH - MANDRN",
+      "flavor": "Cake, Mandarin"
     },
     {
       "name": "MustH - ORNJ TEAM",
@@ -13229,7 +13702,10 @@
     },
     {
       "name": "Musthave - Cherry Cola",
-      "flavor": "Kirsche, Cola"
+      "flavor": "Kirsche, Cola",
+      "aliases": [
+        "Musthave - CHRY COL"
+      ]
     },
     {
       "name": "Musthave - Cherry Juice",
@@ -13593,7 +14069,7 @@
     },
     {
       "name": "Musthave Germany - Eldery",
-      "flavor": "Elderflower, Greentea"
+      "flavor": "Elderflower, Green_tea"
     },
     {
       "name": "Musthave Germany - Frosty",
@@ -13697,7 +14173,7 @@
     },
     {
       "name": "Nakhla - Melon",
-      "flavor": "Melone, Honeydew_melon"
+      "flavor": "Melone, Honeydew"
     },
     {
       "name": "Nakhla - Mint",
@@ -13917,7 +14393,7 @@
     },
     {
       "name": "Nargilem - Dragon Bery",
-      "flavor": "Dragonfruit, Wild_berry"
+      "flavor": "Dragon_fruit, Wild_berry"
     },
     {
       "name": "Nargilem - Green",
@@ -14068,7 +14544,7 @@
       "flavor": null
     },
     {
-      "name": "Nash Black - Cinnamon Roll",
+      "name": "Nash Black - Cinnamon",
       "flavor": "Zimt"
     },
     {
@@ -14201,7 +14677,10 @@
     },
     {
       "name": "Nash Black - Jubilee",
-      "flavor": "Rose, Creamy, Dough, Pistazie"
+      "flavor": "Rose, Creamy, Dough, Pistazie",
+      "aliases": [
+        "Nash Black - Persian Bakery"
+      ]
     },
     {
       "name": "Nash Black - Juniper",
@@ -14424,6 +14903,10 @@
       "flavor": null
     },
     {
+      "name": "Nash Black - Shortbread",
+      "flavor": "Keks, Karamell"
+    },
+    {
       "name": "Nash Black - Skittles",
       "flavor": "Skittles"
     },
@@ -14556,6 +15039,22 @@
       "flavor": null
     },
     {
+      "name": "Nash Cigar - Absinthe",
+      "flavor": "Absinth"
+    },
+    {
+      "name": "Nash Cigar - Caramel",
+      "flavor": "Karamell"
+    },
+    {
+      "name": "Nash Cigar - Gin",
+      "flavor": "Gin"
+    },
+    {
+      "name": "Nash Cigar - White Wine",
+      "flavor": "White_wine"
+    },
+    {
       "name": "O's - 54",
       "flavor": "Minze, Wassermelone"
     },
@@ -14601,7 +15100,7 @@
     },
     {
       "name": "O's - Red Death",
-      "flavor": "Dragonfruit, Red_berry"
+      "flavor": "Dragon_fruit, Red_berry"
     },
     {
       "name": "O's - Red Lagoon",
@@ -14682,6 +15181,10 @@
     {
       "name": "Ocean Strong - Raptastic",
       "flavor": "Himbeere, Rose"
+    },
+    {
+      "name": "Ocean Virginia - Iced Splash",
+      "flavor": "Grapefruit, Ice"
     },
     {
       "name": "Ocean Virginia - Pasito",
@@ -14805,7 +15308,7 @@
     },
     {
       "name": "Original Virginia Virginia - Green Tea",
-      "flavor": "Greentea"
+      "flavor": "Green_tea"
     },
     {
       "name": "Original Virginia Virginia - Guave",
@@ -14956,6 +15459,22 @@
       "flavor": "Kirsche, Blaubeere, Pfirsich, Spearmint"
     },
     {
+      "name": "Oven - Himbeeren",
+      "flavor": "Himbeere"
+    },
+    {
+      "name": "Oven - Passionbliss",
+      "flavor": "Maracuja"
+    },
+    {
+      "name": "Oven - Red Gooseberry",
+      "flavor": "Red_gooseberry"
+    },
+    {
+      "name": "Oven - Tangelo Twist",
+      "flavor": "Grapefruit, Mandarin"
+    },
+    {
       "name": "Overdose - Arome Rum",
       "flavor": "Traube, Rum, Karamell"
     },
@@ -15009,7 +15528,7 @@
     },
     {
       "name": "Overdose - Dragon Fruit",
-      "flavor": "Dragonfruit"
+      "flavor": "Dragon_fruit"
     },
     {
       "name": "Overdose - Expertmint",
@@ -15153,7 +15672,7 @@
     },
     {
       "name": "Overdose - Spiced Ulun",
-      "flavor": "Honig, Ingwer, Greentea"
+      "flavor": "Honig, Ingwer, Green_tea"
     },
     {
       "name": "Overdose - Strawberry",
@@ -15190,6 +15709,14 @@
     {
       "name": "Overdose - Wild Strawberry",
       "flavor": "Erdbeere"
+    },
+    {
+      "name": "Overdose Perfume - Black Banano",
+      "flavor": "Perfume, Banane, Vanille"
+    },
+    {
+      "name": "Overdose Perfume - Lost Futura",
+      "flavor": "Kirsche, Rose, Floral"
     },
     {
       "name": "Overdozz - 1st Love",
@@ -15528,6 +16055,14 @@
       "flavor": "Beerenmix, Wood"
     },
     {
+      "name": "Palitra Heavy - Jasmine",
+      "flavor": "Jasmin"
+    },
+    {
+      "name": "Purebaco - Purebaco",
+      "flavor": "Traube"
+    },
+    {
       "name": "Ready - African Queen",
       "flavor": "Fruit_mix, Berry_mix"
     },
@@ -15609,7 +16144,7 @@
     },
     {
       "name": "Ready - Morocco",
-      "flavor": "Tee, Spices, Citrus"
+      "flavor": "Tee, Spice, Citrus"
     },
     {
       "name": "Ready - One Night Stand",
@@ -15681,11 +16216,17 @@
     },
     {
       "name": "Revoshi - Baked Peach",
-      "flavor": "Pfirsich, Karamell"
+      "flavor": "Pfirsich, Karamell",
+      "aliases": [
+        "Revoshi - Pişmiş şeftali"
+      ]
     },
     {
       "name": "Revoshi - Biscuit",
-      "flavor": "Keks, Vanille, Sahne"
+      "flavor": "Keks, Vanille, Sahne",
+      "aliases": [
+        "Revoshi - BSC"
+      ]
     },
     {
       "name": "Revoshi - Black Grape",
@@ -15713,7 +16254,10 @@
     },
     {
       "name": "Revoshi - Gr. M",
-      "flavor": "Minze, Grape_white"
+      "flavor": "Minze, White_grape",
+      "aliases": [
+        "Revoshi - Grape Mint"
+      ]
     },
     {
       "name": "Revoshi - Leonidas Spirit",
@@ -15721,11 +16265,14 @@
     },
     {
       "name": "Revoshi - Mandela's 27",
-      "flavor": "Melone, Maracuja, Dragonfruit"
+      "flavor": "Melone, Maracuja, Dragon_fruit"
     },
     {
       "name": "Revoshi - Mastic Gum",
-      "flavor": "Mastic_gum"
+      "flavor": "Mastic_gum",
+      "aliases": [
+        "Revoshi - Falim mstc"
+      ]
     },
     {
       "name": "Revoshi - Ola Zapata",
@@ -15733,7 +16280,7 @@
     },
     {
       "name": "Revoshi - Pancho Villa",
-      "flavor": "Honeydew_melon, Maracuja, Zitrone, Orange, Minze"
+      "flavor": "Honeydew, Maracuja, Zitrone, Orange, Minze"
     },
     {
       "name": "Revoshi - Vivaldi Latam",
@@ -15801,7 +16348,7 @@
     },
     {
       "name": "Rustpunk - Sakura",
-      "flavor": "Kirsche"
+      "flavor": "Cherry_blossom"
     },
     {
       "name": "Rustpunk - Sea Buckthorn",
@@ -15973,7 +16520,7 @@
     },
     {
       "name": "Rustpunk Original - Waffles",
-      "flavor": "Waffles"
+      "flavor": "Waffle"
     },
     {
       "name": "Rustpunk Original - Watermelon",
@@ -16081,7 +16628,7 @@
     },
     {
       "name": "Sapphire Crown - Green Tea",
-      "flavor": "Greentea"
+      "flavor": "Green_tea"
     },
     {
       "name": "Sapphire Crown - Greender",
@@ -16137,7 +16684,7 @@
     },
     {
       "name": "Sapphire Crown - Matcha Coco",
-      "flavor": "Kokosnuss, Greentea"
+      "flavor": "Kokosnuss, Green_tea"
     },
     {
       "name": "Sapphire Crown - Melon",
@@ -16180,12 +16727,20 @@
       "flavor": "Sahne, Zimt, Pumpkin, Kaffee"
     },
     {
+      "name": "Sapphire Crown - Raspberry Peony",
+      "flavor": "Himbeere, Peony"
+    },
+    {
       "name": "Sapphire Crown - Redberry",
       "flavor": "Beerenmix"
     },
     {
       "name": "Sapphire Crown - Riesling",
       "flavor": "Traube"
+    },
+    {
+      "name": "Sapphire Crown - Ripe Mango",
+      "flavor": "Mango"
     },
     {
       "name": "Sapphire Crown - Roibos Creme Caramel",
@@ -16206,6 +16761,10 @@
     {
       "name": "Sapphire Crown - Skittlez",
       "flavor": "Skittles"
+    },
+    {
+      "name": "Sapphire Crown - Sunny Peach",
+      "flavor": "Pfirsich"
     },
     {
       "name": "Sapphire Crown - Super Nova",
@@ -16737,7 +17296,7 @@
     },
     {
       "name": "Satyr Aroma Collection - Greentea",
-      "flavor": "Greentea"
+      "flavor": "Green_tea"
     },
     {
       "name": "Satyr Aroma Collection - Griffinberry",
@@ -16925,7 +17484,7 @@
     },
     {
       "name": "Satyr Aroma Collection - Pussy Fruit",
-      "flavor": "Dragonfruit"
+      "flavor": "Dragon_fruit"
     },
     {
       "name": "Satyr Aroma Collection - Queen of Persia",
@@ -16945,7 +17504,7 @@
     },
     {
       "name": "Satyr Aroma Collection - Sakura Expert",
-      "flavor": "Kirsche, Herbal, Floral"
+      "flavor": "Herbal, Floral, Cherry_blossom"
     },
     {
       "name": "Satyr Aroma Collection - Skazka",
@@ -17132,6 +17691,10 @@
       "flavor": "Tobacco"
     },
     {
+      "name": "Satyr Hookah Cigar Collection - Cigar Tsar",
+      "flavor": "Nut, Schokolade, Perfume"
+    },
+    {
       "name": "Satyr Hookah Cigar Collection - Custom Tennessee Whiskey",
       "flavor": "Tobacco, Whiskey"
     },
@@ -17208,6 +17771,10 @@
       "flavor": "Tobacco"
     },
     {
+      "name": "Satyr Old School Collection - Elysium",
+      "flavor": "Herbal"
+    },
+    {
       "name": "Satyr Old School Collection - Excalibur",
       "flavor": "Tobacco"
     },
@@ -17272,6 +17839,10 @@
       "flavor": "Tobacco, Prune"
     },
     {
+      "name": "Satyr Old School Collection - Wanton Wench",
+      "flavor": "Cocoa, Vanille"
+    },
+    {
       "name": "Satyr Old School Collection - White",
       "flavor": "Melone, Birne, Milch, Tobacco"
     },
@@ -17309,7 +17880,7 @@
     },
     {
       "name": "Satyr Platinum Collection - Gin Jutsu",
-      "flavor": "Sahne, Gin, Tobacco, Greentea"
+      "flavor": "Sahne, Gin, Tobacco, Green_tea"
     },
     {
       "name": "Satyr Platinum Collection - Grinder",
@@ -17353,7 +17924,7 @@
     },
     {
       "name": "Savu - Cheftali",
-      "flavor": "Peach_ice_tea"
+      "flavor": "Pfirsich, Ice_tea"
     },
     {
       "name": "Savu - Cocovay",
@@ -17365,7 +17936,7 @@
     },
     {
       "name": "Savu - Gallia",
-      "flavor": "Honeydew_melon"
+      "flavor": "Honeydew"
     },
     {
       "name": "Savu - Green Bear",
@@ -17421,11 +17992,19 @@
     },
     {
       "name": "Savu - Yoggo",
-      "flavor": "Yoghurt, Sahne, Erdbeere"
+      "flavor": "Yogurt, Sahne, Erdbeere"
     },
     {
       "name": "Savu main line - Speedy",
       "flavor": "Minze"
+    },
+    {
+      "name": "SAYes - Straw",
+      "flavor": "Erdbeere"
+    },
+    {
+      "name": "SAYes Dark - PINKMANN",
+      "flavor": "Grapefruit, Minze"
     },
     {
       "name": "Sebero - Amarena Chry",
@@ -17456,6 +18035,10 @@
       "flavor": "Kirsche, Granatapfel, Blaubeere, Ice, Tee, Vanille"
     },
     {
+      "name": "Sebero Artic Mix - Cucumber Sprite",
+      "flavor": "Gurke, Lemonade, Zitrone"
+    },
+    {
       "name": "Sebero Artic Mix - Fresh Time",
       "flavor": "Mango, Zitrone, Kirsche, Ice, Thyme"
     },
@@ -17466,6 +18049,10 @@
     {
       "name": "Sebero Artic Mix - Fruit Tea",
       "flavor": "Birne, Cranberry, Fruit_tea"
+    },
+    {
+      "name": "Sebero Artic Mix - Fruit Yogurt",
+      "flavor": "Mango, Himbeere, Yogurt"
     },
     {
       "name": "Sebero Artic Mix - Jelly Fruit",
@@ -17481,7 +18068,7 @@
     },
     {
       "name": "Sebero Artic Mix - Spice Fruit",
-      "flavor": "Rhubarb, Black_currant, Erdbeere, Guave, Ice, Tee, Spices"
+      "flavor": "Rhubarb, Black_currant, Erdbeere, Guave, Ice, Tee, Spice"
     },
     {
       "name": "Sebero Artic Mix - Tarragon",
@@ -17512,6 +18099,10 @@
       "flavor": "Brombeere"
     },
     {
+      "name": "Sebero Black - Blue Forest",
+      "flavor": "Blaubeere"
+    },
+    {
       "name": "Sebero Black - Cactus",
       "flavor": "Cactus"
     },
@@ -17522,6 +18113,10 @@
     {
       "name": "Sebero Black - Cookie Monster",
       "flavor": "Kokosnuss, Keks"
+    },
+    {
+      "name": "Sebero Black - Crn",
+      "flavor": "Corn, Sahne"
     },
     {
       "name": "Sebero Black - Del Toro",
@@ -17556,6 +18151,10 @@
       "flavor": "Kiwi, Grüner Apfel"
     },
     {
+      "name": "Sebero Black - Grnt",
+      "flavor": "Granatapfel"
+    },
+    {
       "name": "Sebero Black - Gummy Bear",
       "flavor": "Zitrone, Candy"
     },
@@ -17586,6 +18185,10 @@
     {
       "name": "Sebero Black - Limonchello",
       "flavor": "Zitrone, Süß"
+    },
+    {
+      "name": "Sebero Black - Lmn candi",
+      "flavor": "Zitrone, Candy"
     },
     {
       "name": "Sebero Black - Love Is",
@@ -17625,11 +18228,15 @@
     },
     {
       "name": "Sebero Black - Root Beer",
-      "flavor": "Lemonade, Vanille, Spices"
+      "flavor": "Lemonade, Vanille, Spice"
     },
     {
       "name": "Sebero Black - Rspberi",
       "flavor": "Himbeere"
+    },
+    {
+      "name": "Sebero Black - Rspberi Rffelo",
+      "flavor": "Kokosnuss, Himbeere, Mandel"
     },
     {
       "name": "Sebero Black - Sharlot",
@@ -17657,7 +18264,10 @@
     },
     {
       "name": "Sebero Black - Vanilla",
-      "flavor": "Vanille"
+      "flavor": "Vanille",
+      "aliases": [
+        "Sebero Black - Wonder"
+      ]
     },
     {
       "name": "Sebero Black - Very Peri",
@@ -17669,7 +18279,7 @@
     },
     {
       "name": "Sebero Black - Western",
-      "flavor": "Cigar, Spices"
+      "flavor": "Cigar, Spice"
     },
     {
       "name": "Sebero Black - Wild Berries",
@@ -17681,7 +18291,10 @@
     },
     {
       "name": "Sebero Classic - Apricot",
-      "flavor": "Aprikose"
+      "flavor": "Aprikose",
+      "aliases": [
+        "Sebero Classic - Joyce"
+      ]
     },
     {
       "name": "Sebero Classic - Arctic",
@@ -17897,7 +18510,7 @@
     },
     {
       "name": "Sebero Classic - Spice Tea",
-      "flavor": "Tee, Spices, Citrus"
+      "flavor": "Tee, Spice, Citrus"
     },
     {
       "name": "Sebero Classic - Stopka",
@@ -17969,7 +18582,7 @@
     },
     {
       "name": "Serverny - Arabskiy Frukt",
-      "flavor": "Spices, Fruit_mix"
+      "flavor": "Spice, Fruit_mix"
     },
     {
       "name": "Serverny - Arbuzny Limonad",
@@ -17981,7 +18594,7 @@
     },
     {
       "name": "Serverny - Avtorskiy",
-      "flavor": "Spices"
+      "flavor": "Spice"
     },
     {
       "name": "Serverny - Bananovy Rassvet",
@@ -17997,7 +18610,7 @@
     },
     {
       "name": "Serverny - Belyy Chay",
-      "flavor": "Tea_white"
+      "flavor": "White_tea"
     },
     {
       "name": "Serverny - Belyy Persik",
@@ -18237,7 +18850,7 @@
     },
     {
       "name": "Serverny - Pryanoye Vino",
-      "flavor": "Wine, Spices"
+      "flavor": "Wine, Spice"
     },
     {
       "name": "Serverny - Pura Vida",
@@ -18325,7 +18938,7 @@
     },
     {
       "name": "Serverny - Tomat",
-      "flavor": "Spices, Tomato"
+      "flavor": "Spice, Tomato"
     },
     {
       "name": "Serverny - Tropikanka",
@@ -18357,7 +18970,7 @@
     },
     {
       "name": "Serverny - Vostochnye Pryanosti",
-      "flavor": "Zimt, Spices"
+      "flavor": "Zimt, Spice"
     },
     {
       "name": "Serverny - Yuzu Cola",
@@ -18365,7 +18978,7 @@
     },
     {
       "name": "Serverny - Zelenyy Chay",
-      "flavor": "Greentea"
+      "flavor": "Green_tea"
     },
     {
       "name": "Serverny - Zolotoy",
@@ -18393,7 +19006,7 @@
     },
     {
       "name": "Serverny Professional - Ganpauder",
-      "flavor": "Greentea"
+      "flavor": "Green_tea"
     },
     {
       "name": "Serverny Professional - Granat",
@@ -18549,7 +19162,7 @@
     },
     {
       "name": "Shades - Dragonballs",
-      "flavor": "Dragonfruit, Black_currant, Litschi"
+      "flavor": "Litschi, Dragon_fruit, Black_currant"
     },
     {
       "name": "Shades - GRPPORN",
@@ -18589,7 +19202,7 @@
     },
     {
       "name": "ShishaKartell - Plata o Plomo",
-      "flavor": "Wassermelone, Granatapfel, Honeydew_melon"
+      "flavor": "Wassermelone, Granatapfel, Honeydew"
     },
     {
       "name": "ShishaKartell - Sexy Sheba",
@@ -18597,7 +19210,7 @@
     },
     {
       "name": "Smoke Angels First Line - Acid Berry",
-      "flavor": "Red_berries, Sour"
+      "flavor": "Red_berry, Sour"
     },
     {
       "name": "Smoke Angels First Line - Cloudberry",
@@ -18665,7 +19278,7 @@
     },
     {
       "name": "Smoke Angels First Line - Zen Latte",
-      "flavor": "Jasmin, Milch, Greentea"
+      "flavor": "Jasmin, Milch, Green_tea"
     },
     {
       "name": "Smoke Island - Bingel Bangel",
@@ -18765,7 +19378,7 @@
     },
     {
       "name": "Smyrna - Dino Pink",
-      "flavor": "Erdbeere, Yoghurt"
+      "flavor": "Erdbeere, Yogurt"
     },
     {
       "name": "Smyrna - Manuela Cooks",
@@ -18917,7 +19530,7 @@
     },
     {
       "name": "Social Smoke - Chai Latte",
-      "flavor": "Black_tea, Spices, Cardamom"
+      "flavor": "Black_tea, Spice, Cardamom"
     },
     {
       "name": "Social Smoke - Chocolate Chill",
@@ -18993,11 +19606,11 @@
     },
     {
       "name": "Social Smoke - Honey Dew Melon Chill",
-      "flavor": "Honeydew_melon"
+      "flavor": "Honeydew"
     },
     {
       "name": "Social Smoke - Honeydew Melon",
-      "flavor": "Honeydew_melon"
+      "flavor": "Honeydew"
     },
     {
       "name": "Social Smoke - Hong Kong Milk Tea",
@@ -19045,11 +19658,11 @@
     },
     {
       "name": "Social Smoke - Melon Rush",
-      "flavor": "Honeydew_melon, Berry_mix"
+      "flavor": "Honeydew, Berry_mix"
     },
     {
       "name": "Social Smoke - Mesmerise",
-      "flavor": "Honeydew_melon, Candy, Berry_mix"
+      "flavor": "Honeydew, Candy, Berry_mix"
     },
     {
       "name": "Social Smoke - Mint",
@@ -19073,7 +19686,7 @@
     },
     {
       "name": "Social Smoke - Pandora's Box",
-      "flavor": "Kirsche, Spices"
+      "flavor": "Kirsche, Spice"
     },
     {
       "name": "Social Smoke - Passion Fruit Mojito",
@@ -19305,7 +19918,7 @@
     },
     {
       "name": "Spectrum Classic Line - Dragon Mix",
-      "flavor": "Dragonfruit, Quince"
+      "flavor": "Dragon_fruit, Quince"
     },
     {
       "name": "Spectrum Classic Line - Duchess",
@@ -19473,7 +20086,7 @@
     },
     {
       "name": "Spectrum Classic Line - Pan Mango",
-      "flavor": "Mango, Spices"
+      "flavor": "Mango, Spice"
     },
     {
       "name": "Spectrum Classic Line - Papaya",
@@ -19617,7 +20230,7 @@
     },
     {
       "name": "Spectrum Classic Line - White Grapes",
-      "flavor": "Grape_white"
+      "flavor": "White_grape"
     },
     {
       "name": "Spectrum Classic Line - Wild Strawberry",
@@ -19653,7 +20266,7 @@
     },
     {
       "name": "Spectrum Hard Line - Dragon Mix",
-      "flavor": "Dragonfruit, Quince"
+      "flavor": "Dragon_fruit, Quince"
     },
     {
       "name": "Spectrum Hard Line - Feijoa",
@@ -19713,7 +20326,7 @@
     },
     {
       "name": "Spectrum Kitchen Line - Bruschetta",
-      "flavor": "Bread, Spices, Tomato"
+      "flavor": "Bread, Spice, Tomato"
     },
     {
       "name": "Spectrum Kitchen Line - Herb Cheese",
@@ -19753,7 +20366,7 @@
     },
     {
       "name": "Spectrum Mix Line - Fire Wine",
-      "flavor": "Spices, Mulled_wine"
+      "flavor": "Spice, Mulled_wine"
     },
     {
       "name": "Spectrum Mix Line - Flower Garden",
@@ -19793,7 +20406,7 @@
     },
     {
       "name": "Spectrum Mix Line - Peach Ice Tea",
-      "flavor": "Peach_ice_tea"
+      "flavor": "Pfirsich, Ice_tea"
     },
     {
       "name": "Spectrum Mix Line - Pumpkin Cheese",
@@ -19805,7 +20418,7 @@
     },
     {
       "name": "Spectrum Mix Line - Red Berry",
-      "flavor": "Berry_red"
+      "flavor": "Red_berry"
     },
     {
       "name": "Spectrum Mix Line - Rye Bread",
@@ -20169,7 +20782,7 @@
     },
     {
       "name": "Starbuzz Vintage - Spice Me Red",
-      "flavor": "Zimt, Red_berries"
+      "flavor": "Zimt, Red_berry"
     },
     {
       "name": "Starbuzz Vintage - Tiramisu",
@@ -20201,7 +20814,7 @@
     },
     {
       "name": "Starline - Belgian Waffles",
-      "flavor": "Waffles, Maple_syrup"
+      "flavor": "Waffle, Maple_syrup"
     },
     {
       "name": "Starline - Berry Sorbet",
@@ -20249,7 +20862,7 @@
     },
     {
       "name": "Starline - Dragon Fruit",
-      "flavor": "Dragonfruit"
+      "flavor": "Dragon_fruit"
     },
     {
       "name": "Starline - Energy Drink",
@@ -20277,7 +20890,7 @@
     },
     {
       "name": "Starline - Green Tea",
-      "flavor": "Herbal, Greentea"
+      "flavor": "Herbal, Green_tea"
     },
     {
       "name": "Starline - Guava",
@@ -20661,7 +21274,7 @@
     },
     {
       "name": "Taboo Blonde - Irish Dream",
-      "flavor": "Kokosnuss, Nuts"
+      "flavor": "Kokosnuss, Nut"
     },
     {
       "name": "Taboo Blonde - Italian Passion",
@@ -20713,7 +21326,7 @@
     },
     {
       "name": "Taboo Blonde - Red Fusion",
-      "flavor": "Red_berries"
+      "flavor": "Red_berry"
     },
     {
       "name": "Taboo Blonde - Richman",
@@ -20733,7 +21346,7 @@
     },
     {
       "name": "Taboo Blonde - Talisman",
-      "flavor": "Minze, Greentea"
+      "flavor": "Minze, Green_tea"
     },
     {
       "name": "Taboo Blonde - Tropical Storm",
@@ -20853,7 +21466,7 @@
     },
     {
       "name": "Tabu Tabu by Nube - Melon",
-      "flavor": "Honeydew_melon"
+      "flavor": "Honeydew"
     },
     {
       "name": "Tabu Tabu by Nube - Nuts",
@@ -20949,7 +21562,7 @@
     },
     {
       "name": "Take Green Line - Casanova",
-      "flavor": "Wassermelone, Honeydew_melon"
+      "flavor": "Wassermelone, Honeydew"
     },
     {
       "name": "Take Green Line - Cleopatra",
@@ -20985,11 +21598,11 @@
     },
     {
       "name": "Take Green Line - Queen of the Desert",
-      "flavor": "Dragonfruit, Zitrone, Cactus"
+      "flavor": "Dragon_fruit, Zitrone, Cactus"
     },
     {
       "name": "Take Green Line - Red Lagoon",
-      "flavor": "Erdbeere, Red_berries"
+      "flavor": "Erdbeere, Red_berry"
     },
     {
       "name": "Take Green Line - Studio 54",
@@ -21188,6 +21801,10 @@
       "flavor": "Pfirsich, Kashmir"
     },
     {
+      "name": "Tangiers Noir - #53 Raspberry",
+      "flavor": "Himbeere"
+    },
+    {
       "name": "Tangiers Noir - #69",
       "flavor": "Maracuja"
     },
@@ -21214,6 +21831,10 @@
     {
       "name": "Tangiers Noir - Apricot",
       "flavor": "Aprikose"
+    },
+    {
+      "name": "Tangiers Noir - Aqua Fresca",
+      "flavor": "Gurke, Wassermelone, Limette, Lemonade"
     },
     {
       "name": "Tangiers Noir - Bananas Foster",
@@ -21353,7 +21974,7 @@
     },
     {
       "name": "Tangiers Noir - Green Tea",
-      "flavor": "Greentea"
+      "flavor": "Green_tea"
     },
     {
       "name": "Tangiers Noir - Guajava",
@@ -21536,6 +22157,10 @@
       "flavor": "Grapefruit"
     },
     {
+      "name": "Tangiers Noir - RasFruit",
+      "flavor": "Himbeere, Mango, Ananas, Maracuja"
+    },
+    {
       "name": "Tangiers Noir - Raspberry Iced Tea",
       "flavor": "Tee, Himbeere"
     },
@@ -21553,7 +22178,7 @@
     },
     {
       "name": "Tangiers Noir - Schnozzberry",
-      "flavor": "Candy, Mixed_berry"
+      "flavor": "Candy, Mixed_berries"
     },
     {
       "name": "Tangiers Noir - Sevilla Orange",
@@ -21636,6 +22261,10 @@
       "flavor": "Grapefruit"
     },
     {
+      "name": "Theo - Gingerale",
+      "flavor": "Ingwer, Soda"
+    },
+    {
       "name": "Theo - Green Ape",
       "flavor": "Apfel"
     },
@@ -21669,7 +22298,7 @@
     },
     {
       "name": "Theo - W. Grap",
-      "flavor": "White_grapes"
+      "flavor": "White_grape"
     },
     {
       "name": "Theo X - Waterboarmint",
@@ -21885,7 +22514,7 @@
     },
     {
       "name": "Trifecta Dark - Manzanas",
-      "flavor": "Apple_red, Anise, Greentea"
+      "flavor": "Apple_red, Anise, Green_tea"
     },
     {
       "name": "Trifecta Dark - Morning Glory",
@@ -21949,7 +22578,7 @@
     },
     {
       "name": "Trofimoffs Burley - Cashmere Nectarine",
-      "flavor": "Spices, Nectarine"
+      "flavor": "Spice, Nectarine"
     },
     {
       "name": "Trofimoffs Burley - Cocos",
@@ -21993,11 +22622,11 @@
     },
     {
       "name": "Trofimoffs Burley - Green Tea",
-      "flavor": "Greentea"
+      "flavor": "Green_tea"
     },
     {
-      "name": "Trofimoffs Burley - Hazel Hut x Hoob",
-      "flavor": "Walnut"
+      "name": "Trofimoffs Burley - Hazel Hut",
+      "flavor": "Haselnuss"
     },
     {
       "name": "Trofimoffs Burley - Hurtleberry",
@@ -22089,7 +22718,7 @@
     },
     {
       "name": "Trofimoffs Burley - Sujuk",
-      "flavor": "Meat, Spices, Tomato"
+      "flavor": "Meat, Spice, Tomato"
     },
     {
       "name": "Trofimoffs Burley - Tangerine",
@@ -22148,6 +22777,14 @@
       "flavor": "Beerenmix, Erdbeere, Stachelbeere"
     },
     {
+      "name": "Trofimoffs John Caliano Fest - Beauty",
+      "flavor": "Tobacco"
+    },
+    {
+      "name": "Trofimoffs John Caliano Fest - C-137",
+      "flavor": "Tobacco, Rum"
+    },
+    {
       "name": "Trofimoffs John Caliano Fest - Calvados",
       "flavor": "Alcohol, Apfel, Oak"
     },
@@ -22156,8 +22793,20 @@
       "flavor": "Feijoa"
     },
     {
+      "name": "Trofimoffs John Caliano Fest - Goodness",
+      "flavor": "Tobacco"
+    },
+    {
       "name": "Trofimoffs John Caliano Fest - Pear Date",
       "flavor": "Birne, Date"
+    },
+    {
+      "name": "Trofimoffs John Caliano Fest - Taste",
+      "flavor": "Tobacco"
+    },
+    {
+      "name": "Trofimoffs John Caliano Fest - Truth",
+      "flavor": "Tobacco"
     },
     {
       "name": "Trofimoffs No Aroma - Añejo",
@@ -22181,7 +22830,7 @@
     },
     {
       "name": "Trofimoffs No Aroma - Like Zaghoul",
-      "flavor": "Tobacco, Spices"
+      "flavor": "Tobacco, Spice"
     },
     {
       "name": "Trofimoffs No Aroma - Limoncello",
@@ -22301,7 +22950,7 @@
     },
     {
       "name": "True Passion - Kakarot",
-      "flavor": "Limette, Dragonfruit, Orange"
+      "flavor": "Limette, Dragon_fruit, Orange"
     },
     {
       "name": "True Passion - Le Cak",
@@ -22361,7 +23010,10 @@
     },
     {
       "name": "True Passion - Ringle Rangle",
-      "flavor": "Grapefruit, Maracuja, Limette"
+      "flavor": "Grapefruit, Maracuja, Limette",
+      "aliases": [
+        "True Passion - Ringel Rangel"
+      ]
     },
     {
       "name": "True Passion - Robinson Crusoe",
@@ -22377,7 +23029,7 @@
     },
     {
       "name": "True Passion - Tropical Dragon",
-      "flavor": "Limette, Dragonfruit, Papaya, Maracuja"
+      "flavor": "Limette, Dragon_fruit, Papaya, Maracuja"
     },
     {
       "name": "True Passion - Vaja Blue",
@@ -22398,6 +23050,10 @@
     {
       "name": "Tumbaki - Banan1 Slush",
       "flavor": "Sahne, Shake, Banane"
+    },
+    {
+      "name": "Tumbaki - black sparkle",
+      "flavor": "Cola, Citrus, Ice"
     },
     {
       "name": "Tumbaki - Blackb2rry Flash",
@@ -22444,12 +23100,16 @@
       "flavor": "Jasmin, Lavender, Coolant, Flower"
     },
     {
+      "name": "Tumbaki - Ghost",
+      "flavor": "Honeydew, Ice_bonbon, Vanille"
+    },
+    {
       "name": "Tumbaki - Golden Dragon",
-      "flavor": "Dragonfruit"
+      "flavor": "Dragon_fruit"
     },
     {
       "name": "Tumbaki - Golden Dragon Flash",
-      "flavor": "Minze, Dragonfruit"
+      "flavor": "Minze, Dragon_fruit"
     },
     {
       "name": "Tumbaki - Golden Pistach10",
@@ -22490,6 +23150,10 @@
     {
       "name": "Tumbaki - Liberty Lem1n",
       "flavor": "Zitrone, Sour"
+    },
+    {
+      "name": "Tumbaki - Makai",
+      "flavor": "Banane, Kokosnuss, Ananas, Fresh"
     },
     {
       "name": "Tumbaki - Manila Mang1",
@@ -22552,6 +23216,10 @@
       "flavor": "Rose"
     },
     {
+      "name": "Tumbaki - Rocket",
+      "flavor": "Citrus, Limette, Ice"
+    },
+    {
       "name": "Tumbaki - Royal Blue",
       "flavor": "Blaubeere"
     },
@@ -22562,6 +23230,10 @@
     {
       "name": "Tumbaki - Splash Lem2n Flash",
       "flavor": "Minze, Zitrone, Zest"
+    },
+    {
+      "name": "Tumbaki - Sun Splash",
+      "flavor": "Mandarin, Orange, Ice"
     },
     {
       "name": "Tumbaki - Sweet Strawb1rry",
@@ -22645,7 +23317,7 @@
     },
     {
       "name": "Uncut Hookah John Robust - GFE",
-      "flavor": "Grapefruit, Berry_red"
+      "flavor": "Grapefruit, Red_berry"
     },
     {
       "name": "Uncut Hookah John Robust - IMANGA",
@@ -22676,6 +23348,10 @@
       "flavor": "Ice, Limette, Pfirsich"
     },
     {
+      "name": "Vidavi - Barrylicious",
+      "flavor": "Forest_berries, Blaubeere, Brombeere"
+    },
+    {
       "name": "Vidavi - Black Shock",
       "flavor": "Brombeere, Lemonade"
     },
@@ -22686,6 +23362,10 @@
     {
       "name": "Vidavi - Colima",
       "flavor": "Cola, Limette"
+    },
+    {
+      "name": "Vidavi - Lem Fleek",
+      "flavor": "Zitrone, Ice"
     },
     {
       "name": "Vidavi - Marine",
@@ -23057,7 +23737,7 @@
     },
     {
       "name": "XRacher - Ding Dang!!!",
-      "flavor": "Dragonfruit, Zitrone, Ice, Kaugummi"
+      "flavor": "Dragon_fruit, Zitrone, Ice, Kaugummi"
     },
     {
       "name": "XRacher - Duesenberg",
@@ -23121,7 +23801,7 @@
     },
     {
       "name": "XRacher - Pch ICE T",
-      "flavor": "Peach_ice_tea"
+      "flavor": "Pfirsich, Ice_tea"
     },
     {
       "name": "XRacher - Pchy",
@@ -23137,7 +23817,27 @@
     },
     {
       "name": "XRacher - Twang Bang",
-      "flavor": "Blaubeere, Ice, Red_berries"
+      "flavor": "Blaubeere, Ice, Red_berry"
+    },
+    {
+      "name": "Zipsmoke - Bloody Heaven",
+      "flavor": "Blutorange, Elderflower"
+    },
+    {
+      "name": "Zipsmoke - Desert Sunset",
+      "flavor": "Grapefruit, Cactus, Aloe_vera"
+    },
+    {
+      "name": "Zipsmoke - Reloaded",
+      "flavor": "Traube, Minze, Basilikum"
+    },
+    {
+      "name": "Zipsmoke - Smooth Infusion",
+      "flavor": "Mocha, Karamell, Sahne, Whiskey"
+    },
+    {
+      "name": "Zipsmoke - Zen Garden",
+      "flavor": "Kirsche, Jasmin"
     },
     {
       "name": "Zomo - Absolut Zero",
@@ -23249,15 +23949,15 @@
     },
     {
       "name": "Zomo - Dragon Fruit",
-      "flavor": "Dragonfruit"
+      "flavor": "Dragon_fruit"
     },
     {
       "name": "Zomo - Dragon Wall",
-      "flavor": "Dragonfruit, Pfirsich"
+      "flavor": "Dragon_fruit, Pfirsich"
     },
     {
       "name": "Zomo - Dry Sahara",
-      "flavor": "Süß, Prickly_pear"
+      "flavor": "Kaffee, Spice, Ice"
     },
     {
       "name": "Zomo - Dubai",
@@ -23301,7 +24001,7 @@
     },
     {
       "name": "Zomo - Gudda",
-      "flavor": "Minze, Dragonfruit"
+      "flavor": "Minze, Dragon_fruit"
     },
     {
       "name": "Zomo - Gum",
@@ -23313,7 +24013,7 @@
     },
     {
       "name": "Zomo - Havana Style",
-      "flavor": "Dragonfruit, Zitrone, Coolant"
+      "flavor": "Dragon_fruit, Zitrone, Coolant"
     },
     {
       "name": "Zomo - Honey",
@@ -23393,7 +24093,7 @@
     },
     {
       "name": "Zomo - Miami White",
-      "flavor": "Dragonfruit, Zitrone, Exotic"
+      "flavor": "Dragon_fruit, Zitrone, Exotic"
     },
     {
       "name": "Zomo - Mikonos Island",
@@ -23481,7 +24181,7 @@
     },
     {
       "name": "Zomo - Rio In",
-      "flavor": "Dragonfruit, Guave, Tropical"
+      "flavor": "Dragon_fruit, Guave, Tropical"
     },
     {
       "name": "Zomo - Secret of Babylon",
@@ -23644,8 +24344,12 @@
       "flavor": "Zitrone, Orange, Tropical, Citrus, Maracuja"
     },
     {
+      "name": "Zomo Base - Tasmania Lyptus",
+      "flavor": "Eucalyptus"
+    },
+    {
       "name": "Zomo Dragonfruit, Apple - Draco Drapple",
-      "flavor": "Dragonfruit, Apfel"
+      "flavor": "Dragon_fruit, Apfel"
     }
   ]
 }

@@ -426,6 +426,13 @@ html.swg-android .swg-dl-option {
   overflow-wrap: anywhere;
 }
 
+html.swg-android .swg-dl-hint {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.78rem;
+  color: var(--text-secondary, #9fb0c8);
+}
+
 html.swg-android .swg-dl-option:last-child {
   border-bottom: 0;
 }

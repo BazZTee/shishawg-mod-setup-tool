@@ -98,7 +98,8 @@ function requestTrello(options, body) {
   });
 }
 
-function buildAttachmentMultipart(attachment, boundary = `----SWGModTool${crypto.randomBytes(12).toString('hex')}`) {
+// Lowercase boundary: on Android the body travels as File, whose type is lowercased.
+function buildAttachmentMultipart(attachment, boundary = `----swgmodtool${crypto.randomBytes(12).toString('hex')}`) {
   const header = Buffer.from(
     `--${boundary}\r\n` +
     `Content-Disposition: form-data; name="file"; filename="${attachment.name}"\r\n` +

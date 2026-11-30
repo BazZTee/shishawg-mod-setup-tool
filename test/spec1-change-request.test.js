@@ -56,6 +56,7 @@ test('buildChangeRequestIssueUrl creates correct pre-filled GitHub Issue URL wit
   assert.ok(viewMapMatch, 'getCurrentViewDisplayName function should exist in renderer.js');
   vm.runInContext(viewMapMatch[0], context);
 
+  vm.runInContext(rendererCode.match(/function describeFeedbackPlatform\(\) \{[\s\S]*?^\}/m)[0], context);
   const contextTableMatch = rendererCode.match(/function buildChangeRequestContextTable\(category\) \{[\s\S]*?^\}/m);
   assert.ok(contextTableMatch, 'buildChangeRequestContextTable function should exist in renderer.js');
   vm.runInContext(contextTableMatch[0], context);
@@ -105,6 +106,7 @@ test('buildChangeRequestIssueUrl handles logged-out mod gracefully', () => {
   const viewMapMatch = rendererCode.match(/function getCurrentViewDisplayName\(viewId\) \{[\s\S]*?^\}/m);
   vm.runInContext(viewMapMatch[0], context);
 
+  vm.runInContext(rendererCode.match(/function describeFeedbackPlatform\(\) \{[\s\S]*?^\}/m)[0], context);
   const contextTableMatch = rendererCode.match(/function buildChangeRequestContextTable\(category\) \{[\s\S]*?^\}/m);
   vm.runInContext(contextTableMatch[0], context);
 
@@ -121,9 +123,9 @@ test('buildChangeRequestIssueUrl handles logged-out mod gracefully', () => {
   assert.ok(bodyParam.includes('Keine aktive Kopf-Session'));
 });
 
-test('release version bumped to 8.0.13 in package.json and index.html', () => {
-  assert.equal(pkgJson.version, '8.0.13');
-  assert.match(indexHtml, /id="app-version-tag">v8.0.13</);
+test('release version bumped to 8.0.14 in package.json and index.html', () => {
+  assert.equal(pkgJson.version, '8.0.14');
+  assert.match(indexHtml, /id="app-version-tag">v8.0.14</);
 });
 
 test('trelloService maps categories to valid label IDs', () => {

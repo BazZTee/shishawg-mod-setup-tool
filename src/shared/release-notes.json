@@ -1,8 +1,13 @@
 {
-  "version": "8.0.13",
-  "title": "Neu in Version 8.0.13",
+  "version": "8.0.14",
+  "title": "Neu in Version 8.0.14",
   "intro": "Seit 8.0.1: Push-Benachrichtigungen in der Android-App, Lesebestätigungen im Mod-Chat, mehr Kontrolle im Dashboard, verbesserter Setup-Import, private Mod-Nachrichten und ChatGames-Steuerung.",
   "items": [
+    {
+      "icon": "🐞",
+      "title": "Bugreports mit Screenshots in der Android-App",
+      "description": "Am Tablet scheiterte das Absenden mit angehängtem Screenshot, am Handy kamen die Bilder kaputt bei Trello an. Screenshots werden jetzt gleich beim Auswählen gelesen und unverändert übertragen. Der Bugreport nennt außerdem die Android-Version und ob Handy oder Tablet."
+    },
     {
       "icon": "🏷️",
       "title": "Tabak-Aliase von HookahTools",

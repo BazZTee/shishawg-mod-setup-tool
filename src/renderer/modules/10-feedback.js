@@ -1,4 +1,19 @@
 // Spec #1: Change Request / Feedback issue builder & modal listeners
+
+// "win32 x64" on desktop, "Android 14 (Tablet)" in the app (the Android
+// process shim has no arch).
+function describeFeedbackPlatform() {
+  const platform = typeof process !== 'undefined' && process ? process.platform : '';
+  const userAgent = typeof navigator !== 'undefined' ? navigator.userAgent || '' : '';
+  if (platform === 'android' || /Android/i.test(userAgent)) {
+    const version = userAgent.match(/Android\s+([\d.]+)/i);
+    const isPhone = /Mobile/i.test(userAgent);
+    return `Android${version ? ' ' + version[1] : ''} (${isPhone ? 'Handy' : 'Tablet'})`;
+  }
+  if (!platform) return 'Windows';
+  return [platform, process.arch].filter(Boolean).join(' ');
+}
+
 function getCurrentViewDisplayName(viewId) {
   const map = {
     'view-landing': 'Hauptmenü / Hub',
@@ -33,7 +48,7 @@ function buildChangeRequestContextTable(category) {
     sessionContext = `Kopf #${statsState.activeHeadCount || 1} (${elapsedMins} Min) – ${setupName}`;
   }
 
-  const osPlatform = typeof process !== 'undefined' ? `${process.platform} ${process.arch}` : 'Windows';
+  const osPlatform = describeFeedbackPlatform();
 
   return [
     '### 📋 System- & Kontext-Informationen',
@@ -108,8 +123,12 @@ function setupChangeRequestListeners() {
     });
   };
 
-  const addScreenshots = files => {
+  // Reads the picked files right away. Android only grants read access to a
+  // picked file while the picker result is fresh; clearing the input or waiting
+  // until "Absenden" makes file.arrayBuffer() fail with NotReadableError.
+  const addScreenshots = async files => {
     const incoming = Array.from(files || []);
+    const accepted = [];
     for (const file of incoming) {
       if (!CHANGE_REQUEST_SCREENSHOT_TYPES.has(file.type)) {
         showToast(`„${file.name}“ ist kein unterstütztes Bild.`, 'error');
@@ -119,14 +138,31 @@ function setupChangeRequestListeners() {
         showToast(`„${file.name}“ ist größer als 8 MB.`, 'error');
         continue;
       }
-      if (selectedScreenshots.length >= MAX_CHANGE_REQUEST_SCREENSHOTS) {
+      if (selectedScreenshots.length + accepted.length >= MAX_CHANGE_REQUEST_SCREENSHOTS) {
         showToast('Du kannst höchstens 4 Screenshots anhängen.', 'error');
         break;
       }
-      const duplicate = selectedScreenshots.some(existing =>
+      const duplicate = [...selectedScreenshots, ...accepted].some(existing =>
         existing.name === file.name && existing.size === file.size && existing.lastModified === file.lastModified
       );
-      if (!duplicate) selectedScreenshots.push(file);
+      if (!duplicate) accepted.push(file);
+    }
+    const loaded = await Promise.all(accepted.map(async file => {
+      try {
+        return {
+          name: file.name,
+          type: file.type,
+          size: file.size,
+          lastModified: file.lastModified,
+          data: new Uint8Array(await file.arrayBuffer())
+        };
+      } catch (err) {
+        showToast(`„${file.name}“ konnte nicht gelesen werden. Bitte erneut auswählen.`, 'error');
+        return null;
+      }
+    }));
+    for (const shot of loaded) {
+      if (shot && selectedScreenshots.length < MAX_CHANGE_REQUEST_SCREENSHOTS) selectedScreenshots.push(shot);
     }
     if (inputScreenshots) inputScreenshots.value = '';
     renderScreenshotList();
@@ -184,16 +220,10 @@ function setupChangeRequestListeners() {
       }
 
       btnSubmit.disabled = true;
-      btnSubmit.textContent = selectedScreenshots.length ? '⏳ Screenshots werden vorbereitet...' : '⏳ Wird an Trello gesendet...';
+      btnSubmit.textContent = '⏳ Wird an Trello gesendet...';
 
       try {
-        const screenshots = await Promise.all(selectedScreenshots.map(async file => ({
-          name: file.name,
-          type: file.type,
-          size: file.size,
-          data: new Uint8Array(await file.arrayBuffer())
-        })));
-        btnSubmit.textContent = '⏳ Wird an Trello gesendet...';
+        const screenshots = selectedScreenshots.map(({ name, type, size, data }) => ({ name, type, size, data }));
         const contextTable = buildChangeRequestContextTable(category);
         const res = await ipcRenderer.invoke('app:send-trello-card', {
           category,

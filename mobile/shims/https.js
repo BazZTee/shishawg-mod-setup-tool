@@ -6,6 +6,16 @@ const { Buffer } = require('buffer');
 
 const DROPPED_HEADERS = new Set(['content-length', 'host', 'connection']);
 
+// CapacitorHttp turns a Uint8Array body into text (TextDecoder), which breaks
+// binary uploads such as Trello screenshots. A File body is passed as base64
+// and written byte for byte; our own Content-Type header (with the multipart
+// boundary) still wins over the File type.
+function toBinaryBody(bytes, headers) {
+  if (typeof File === 'undefined') return bytes;
+  const typeKey = Object.keys(headers).find(k => k.toLowerCase() === 'content-type');
+  return new File([bytes], 'body', { type: typeKey ? headers[typeKey] : 'application/octet-stream' });
+}
+
 function request(input, options, callback) {
   if (typeof options === 'function') { callback = options; options = {}; }
   let opts;
@@ -53,7 +63,7 @@ function request(input, options, callback) {
     if (chunks.length) {
       body = chunks.every(c => typeof c === 'string')
         ? chunks.join('')
-        : Buffer.concat(chunks.map(c => (typeof c === 'string' ? Buffer.from(c) : Buffer.from(c))));
+        : toBinaryBody(Buffer.concat(chunks.map(c => Buffer.from(c))), headers);
     }
     fetch(`${protocol}//${host}${port}${opts.path || '/'}`, {
       method: opts.method || 'GET',

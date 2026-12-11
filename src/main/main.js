@@ -18,6 +18,7 @@ const { StreamDeckBridge } = require('./streamDeckBridge');
 const { resolveReleaseNotes } = require('./release-notes');
 const releaseNotes = require('../shared/release-notes.json');
 const { catalogCloudKey, catalogItemName } = require('../shared/catalogChange');
+const { DEFAULT_CLAIM_URL, resolveClaimUrl } = require('../shared/claimUrl');
 
 // State for Live OBS Overlay
 let latestLiveSetup = {
@@ -382,7 +383,7 @@ const DEFAULT_STREAMER_PROFILES = [
     telegram: {
       botToken: '',
       chatId: '',
-      claimUrl: 'https://bazztee.github.io/shishawg-mod-setup-tool/claim.html'
+      claimUrl: DEFAULT_CLAIM_URL
     },
     isDefault: true
   }
@@ -445,7 +446,7 @@ ipcMain.handle('profiles:get-all', async () => {
           prof.telegram = {
             botToken: prof.telegram?.botToken || remoteCfg?.botToken || localToken || '',
             chatId: prof.telegram?.chatId || remoteCfg?.chatId || localChat || '',
-            claimUrl: prof.telegram?.claimUrl || remoteCfg?.claimUrl || localClaim || 'https://bazztee.github.io/shishawg-mod-setup-tool/claim.html'
+            claimUrl: resolveClaimUrl(prof.telegram?.claimUrl || remoteCfg?.claimUrl || localClaim)
           };
         } catch(e) {}
       }
@@ -1103,7 +1104,7 @@ ipcMain.handle('giveaway:get-telegram-config', async () => {
   const profTg = profileMatchesChannel ? (activeProf?.telegram || {}) : {};
   const botToken = profTg.botToken || remoteCfg?.botToken || (chan === 'marved' ? store.get('telegram_bot_token', '') : '');
   const chatId = profTg.chatId || remoteCfg?.chatId || (chan === 'marved' ? store.get('telegram_chat_id', '') : '');
-  const claimUrl = profTg.claimUrl || remoteCfg?.claimUrl || 'https://bazztee.github.io/shishawg-mod-setup-tool/claim.html';
+  const claimUrl = resolveClaimUrl(profTg.claimUrl || remoteCfg?.claimUrl);
 
   return { botToken, chatId, claimUrl };
 });

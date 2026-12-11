@@ -4,6 +4,7 @@ const WebSocket = require('ws');
 const { shell } = require('electron');
 const supabaseService = require('./supabaseService');
 const { prioritizeExactCategory } = require('../shared/categorySearch');
+const { DEFAULT_CLAIM_URL, resolveClaimUrl } = require('../shared/claimUrl');
 
 class TwitchService {
   constructor(mainWindow, store) {
@@ -1358,12 +1359,10 @@ class TwitchService {
         }
 
         // Fetch custom claim url from config if available
-        let claimBaseUrl = 'https://bazztee.github.io/shishawg-mod-setup-tool/claim.html';
+        let claimBaseUrl = DEFAULT_CLAIM_URL;
         try {
           const cfg = await supabaseService.getTelegramConfig(chan);
-          if (cfg && cfg.claimUrl && cfg.claimUrl.trim()) {
-            claimBaseUrl = cfg.claimUrl.trim();
-          }
+          claimBaseUrl = resolveClaimUrl(cfg && cfg.claimUrl);
         } catch(e) {}
 
         const sep = claimBaseUrl.includes('?') ? '&' : '?';
@@ -1446,7 +1445,7 @@ class TwitchService {
     };
 
     await supabaseService.saveGiveawayWinner(item, chan);
-    const claimUrl = `https://bazztee.github.io/shishawg-mod-setup-tool/claim.html?user=${encodeURIComponent(cleanUser)}&prize=${encodeURIComponent(prize)}&id=${uniqueId}&channel=${encodeURIComponent(chan)}&type=${encodeURIComponent(normalizedType)}`;
+    const claimUrl = `${DEFAULT_CLAIM_URL}?user=${encodeURIComponent(cleanUser)}&prize=${encodeURIComponent(prize)}&id=${uniqueId}&channel=${encodeURIComponent(chan)}&type=${encodeURIComponent(normalizedType)}`;
 
     if (postToChat) {
       const msg = `@${cleanUser} 📦 Hier ist dein gesicherter Adresslink für "${prize}" 👉 ${claimUrl}`;

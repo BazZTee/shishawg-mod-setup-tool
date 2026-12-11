@@ -523,7 +523,7 @@ async function loadProfileIntoEditor(profileId) {
         p.telegram = {
           botToken: tgCfg.botToken,
           chatId: tgCfg.chatId || '',
-          claimUrl: tgCfg.claimUrl || 'https://bazztee.github.io/shishawg-mod-setup-tool/claim.html'
+          claimUrl: tgCfg.claimUrl || 'https://bazztee.de/adresseingabe'
         };
       }
     } catch(e) {}
@@ -6618,7 +6618,7 @@ async function announceWinnerWithCountdown(winnerObj) {
 
   const channel = (targetChannelInput ? targetChannelInput.value.trim() : state.targetChannel) || 'marved';
 
-  let claimBaseUrl = 'https://bazztee.github.io/shishawg-mod-setup-tool/claim.html';
+  let claimBaseUrl = 'https://bazztee.de/adresseingabe';
   try {
     const cfg = await ipcRenderer.invoke('giveaway:get-telegram-config');
     if (cfg && cfg.claimUrl && cfg.claimUrl.trim()) {

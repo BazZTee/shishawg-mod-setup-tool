@@ -522,7 +522,7 @@ async function loadProfileIntoEditor(profileId) {
         p.telegram = {
           botToken: tgCfg.botToken,
           chatId: tgCfg.chatId || '',
-          claimUrl: tgCfg.claimUrl || 'https://bazztee.github.io/shishawg-mod-setup-tool/claim.html'
+          claimUrl: tgCfg.claimUrl || 'https://bazztee.de/adresseingabe'
         };
       }
     } catch(e) {}

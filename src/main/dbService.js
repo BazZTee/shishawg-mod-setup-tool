@@ -4,6 +4,7 @@ const https = require('https');
 const { app } = require('electron');
 const { decryptAddress, isEncrypted } = require('./crypto');
 const { CATALOG_CATEGORIES, applyCatalogChange, catalogCloudKey, catalogItemName } = require('../shared/catalogChange');
+const { resolveClaimUrl } = require('../shared/claimUrl');
 const { findSimilarCatalogEntry } = require('../renderer/fuzzy');
 
 const HOOKAHTOOLS_SUPABASE_HOST = 'qgusfuyfuwsdshsdruen.supabase.co';
@@ -1252,9 +1253,7 @@ class DatabaseService {
     if (!cfg || typeof cfg !== 'object') {
       cfg = { botToken: '', chatId: '', claimUrl: '' };
     }
-    if (!cfg.claimUrl) {
-      cfg.claimUrl = 'https://bazztee.github.io/shishawg-mod-setup-tool/claim.html';
-    }
+    cfg.claimUrl = resolveClaimUrl(cfg.claimUrl);
     return cfg;
   }
 

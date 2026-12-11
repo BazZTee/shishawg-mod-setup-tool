@@ -3,7 +3,10 @@ name: Android APK
 on:
   release:
     types: [published]
+  # Branches only: a release tag push would start a second, duplicate build
+  # next to the release event and hit Maven Central rate limits (429).
   push:
+    branches: ['**']
     paths:
       - 'mobile/**'
       - 'src/**'
@@ -27,6 +30,11 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
+          # Cached Gradle dependencies spare most downloads from Maven Central.
+          cache: gradle
+          cache-dependency-path: |
+            mobile/android/**/*.gradle*
+            mobile/android/**/gradle-wrapper.properties
 
       # ubuntu-latest has the Android SDK preinstalled (ANDROID_HOME).
       - name: Check Android SDK

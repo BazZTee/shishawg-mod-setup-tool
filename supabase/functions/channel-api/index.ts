@@ -14,6 +14,7 @@ const ADDRESS_SECRET = Deno.env.get('ADDRESS_ENCRYPTION_SECRET') || '';
 const CORE_MODS = new Set((Deno.env.get('CORE_MODS') || 'marved,bazzteedj,bazztee,flashmobnbg,ga_wo,zusaki,itzda_venom')
   .split(',').map(value => value.trim().toLowerCase()).filter(Boolean));
 
+const CLAIM_FALLBACK_DAYS = 14;
 const admin = createClient(SUPABASE_URL, SERVICE_KEY, { auth: { persistSession: false } });
 // Firebase service account JSON (Projekteinstellungen > Dienstkonten). Without it, push is simply skipped.
 const FCM_SERVICE_ACCOUNT = Deno.env.get('FCM_SERVICE_ACCOUNT') || '';
@@ -435,9 +436,21 @@ async function submitClaim(body: any, twitchToken: string) {
     throw new Error('Der Twitch-Account passt nicht zu diesem Gewinn.');
   }
 
-  const { data: winner, error: lookupError } = await admin.from('giveaway_winners')
+  const { data: exactWinner, error: lookupError } = await admin.from('giveaway_winners')
     .select('id,status').eq('id', body.id).eq('username', username).eq('channel', channel).maybeSingle();
   if (lookupError) throw lookupError;
+  let winner = exactWinner;
+  if (!winner) {
+    // Links from outdated mod clients carry an id that never reached the database.
+    // The Twitch login is verified above, so the user's own newest open prize is safe to use.
+    const since = new Date(Date.now() - CLAIM_FALLBACK_DAYS * 24 * 60 * 60 * 1000).toISOString();
+    const { data: openWinners, error: fallbackError } = await admin.from('giveaway_winners')
+      .select('id,status').eq('username', username).eq('channel', channel)
+      .in('status', ['pending', 'address_received']).gte('created_at', since)
+      .order('created_at', { ascending: false }).limit(10);
+    if (fallbackError) throw fallbackError;
+    winner = (openWinners || []).find((row: any) => row.status === 'pending') || (openWinners || [])[0] || null;
+  }
   if (!winner) throw new Error('Der Gewinn wurde nicht gefunden.');
   if (winner.status === 'sent_to_telegram') throw new Error('Die Daten wurden bereits abgesendet.');
 
@@ -458,7 +471,7 @@ async function submitClaim(body: any, twitchToken: string) {
   const { data, error } = await admin.from('giveaway_winners').update({
     status: 'address_received',
     address: encryptAddress(safeAddress),
-  }).eq('id', body.id).eq('username', username).eq('channel', channel).neq('status', 'sent_to_telegram').select('id').maybeSingle();
+  }).eq('id', winner.id).eq('username', username).eq('channel', channel).neq('status', 'sent_to_telegram').select('id').maybeSingle();
   if (error) throw error;
   if (!data) throw new Error('Die Daten wurden bereits abgesendet.');
   return { id: data.id };

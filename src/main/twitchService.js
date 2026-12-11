@@ -1349,8 +1349,10 @@ class TwitchService {
         };
 
         // Create only: a second mod processing the same event must not reset status or address.
+        let savedToCloud = false;
         try {
           await supabaseService.saveGiveawayWinner(redemptionItem, chan, { createOnly: true });
+          savedToCloud = true;
         } catch(e) {
           console.error('Failed to save channel points redemption to Supabase:', e);
         }
@@ -1375,7 +1377,8 @@ class TwitchService {
 
         // Post automated chat reply with claim link using Mod Priority Cascade
         // (Priority 1: BazZTeeDJ -> Priority 2: FlashmobNBG -> Priority 3: Other Mods)
-        if (autoChat) {
+        // A link without a stored prize fails on the claim page; another mod's client posts instead.
+        if (autoChat && savedToCloud) {
           const uLogin = redeemedUser.toLowerCase();
           const priorityDelay = this.getModPriorityDelay();
           const currentLogin = (this.user?.login || 'mod').toLowerCase();

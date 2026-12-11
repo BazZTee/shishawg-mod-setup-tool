@@ -123,9 +123,9 @@ test('buildChangeRequestIssueUrl handles logged-out mod gracefully', () => {
   assert.ok(bodyParam.includes('Keine aktive Kopf-Session'));
 });
 
-test('release version bumped to 8.0.15 in package.json and index.html', () => {
-  assert.equal(pkgJson.version, '8.0.15');
-  assert.match(indexHtml, /id="app-version-tag">v8.0.15</);
+test('release version bumped to 8.0.16 in package.json and index.html', () => {
+  assert.equal(pkgJson.version, '8.0.16');
+  assert.match(indexHtml, /id="app-version-tag">v8.0.16</);
 });
 
 test('trelloService maps categories to valid label IDs', () => {

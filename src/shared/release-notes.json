@@ -1,8 +1,13 @@
 {
-  "version": "8.0.15",
-  "title": "Neu in Version 8.0.15",
+  "version": "8.0.16",
+  "title": "Neu in Version 8.0.16",
   "intro": "Seit 8.0.1: Push-Benachrichtigungen in der Android-App, Lesebestätigungen im Mod-Chat, mehr Kontrolle im Dashboard, verbesserter Setup-Import, private Mod-Nachrichten und ChatGames-Steuerung.",
   "items": [
+    {
+      "icon": "🔗",
+      "title": "Kurze Adresslinks über bazztee.de",
+      "description": "Adresslinks im Chat führen jetzt über https://bazztee.de/adresseingabe und leiten direkt zur gewohnten Adressseite weiter. Gespeicherte Einstellungen mit der alten GitHub-Adresse werden automatisch umgestellt; alte Links funktionieren weiter."
+    },
     {
       "icon": "📦",
       "title": "Adresslinks für Kohle-Prämien",

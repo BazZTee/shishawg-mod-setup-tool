@@ -1,8 +1,13 @@
 {
-  "version": "8.0.14",
-  "title": "Neu in Version 8.0.14",
+  "version": "8.0.15",
+  "title": "Neu in Version 8.0.15",
   "intro": "Seit 8.0.1: Push-Benachrichtigungen in der Android-App, Lesebestätigungen im Mod-Chat, mehr Kontrolle im Dashboard, verbesserter Setup-Import, private Mod-Nachrichten und ChatGames-Steuerung.",
   "items": [
+    {
+      "icon": "📦",
+      "title": "Adresslinks für Kohle-Prämien",
+      "description": "Gewinner bekamen auf der Adressseite teils „Gewinn nicht gefunden“, wenn der Link von einer älteren Mod-Tool-Version stammte. Die Seite findet den offenen Gewinn jetzt über den bestätigten Twitch-Account. Das Mod-Tool postet den Link außerdem erst, wenn der Gewinn sicher gespeichert ist."
+    },
     {
       "icon": "🐞",
       "title": "Bugreports mit Screenshots in der Android-App",

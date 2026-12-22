@@ -1,8 +1,13 @@
 {
-  "version": "8.0.16",
-  "title": "Neu in Version 8.0.16",
+  "version": "8.0.17",
+  "title": "Neu in Version 8.0.17",
   "intro": "Seit 8.0.1: Push-Benachrichtigungen in der Android-App, Lesebestätigungen im Mod-Chat, mehr Kontrolle im Dashboard, verbesserter Setup-Import, private Mod-Nachrichten und ChatGames-Steuerung.",
   "items": [
+    {
+      "icon": "💬",
+      "title": "Mod-Chat zeigt neue Nachrichten wieder an",
+      "description": "Bei mehr als 100 Nachrichten im Team-Chat wurden neue Nachrichten nicht mehr angezeigt. Jetzt erscheinen immer die neuesten 100. Kann eine Nachricht nicht gesendet werden, erscheint eine Fehlermeldung."
+    },
     {
       "icon": "🔗",
       "title": "Kurze Adresslinks über bazztee.de",

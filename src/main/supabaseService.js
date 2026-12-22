@@ -485,10 +485,12 @@ class SupabaseService {
     try {
       const cleanChan = (channel || 'marved').toLowerCase().replace('#', '');
       const data = await this.secureDb('mod_chat', 'select', cleanChan, {
-        order: { column: 'created_at', ascending: true },
+        // Newest 100 first, then back to chronological order. Ascending + limit would
+        // return the oldest 100 and hide every new message once the chat is longer.
+        order: { column: 'created_at', ascending: false },
         limit: 100
       });
-      return (data || []).map(r => ({
+      return (data || []).reverse().map(r => ({
         id: r.id,
         channel: r.channel || cleanChan,
         senderName: r.sender || 'Mod',
@@ -517,7 +519,7 @@ class SupabaseService {
       return await this.getModChat(channel);
     } catch(err) {
       console.error('Supabase sendModChatMessage error:', err.message);
-      return [];
+      throw err;
     }
   }
 
